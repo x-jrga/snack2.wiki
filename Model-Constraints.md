@@ -1,0 +1,1 @@
+I usually specify only a few. The more there are the less likely Snack will find a solution. Some of the most important ones for me are fiber, complete protein and calories.

@@ -1,0 +1,1 @@
+You can generate software package using maven's "mvn package" command.

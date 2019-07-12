@@ -12,7 +12,7 @@
 
    cd data
 
-   ./startDatabase.sh
+   ./startDatabase.sh (It will start HSQLDB server 2.5.0 on port 9001)
 
 4. Run snack2 application packaged as a jar file
 

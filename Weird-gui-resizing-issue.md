@@ -1,0 +1,1 @@
+Gui has weird resizing problem. Could it be a bug?

@@ -7,3 +7,5 @@ Interface is a bit more complex. Hopefully, code is easier to understand and mod
 * Food nutritional labels provide limited nutritional information and results will be limited by that. There are specialized databases like sr28 that provide more information which I will try to use as much as is practical.
 
 I may eliminate Food and Food Ratio constraint to simplify [gui](https://x-jrga.github.io/snack2/images/screenshot.gif). 
+
+[Running-Snack2](Running-Snack2)

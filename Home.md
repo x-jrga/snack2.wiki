@@ -1,1 +1,1 @@
-Welcome to the snack2 wiki!
+Interface is a bit more complex. Hopefully, code is easier to understand and modify. I may eliminate Food and Food Ratio constraint to simplify gui. These are special cases of Food Nutrient, Food Nutrient Ratio constraints.

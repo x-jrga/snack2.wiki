@@ -1,1 +1,1 @@
-Interface is a bit more complex. Hopefully, code is easier to understand and modify. Food constraint is a special case of Food Nutrient (Quantity) constraint. Food Ratio is a special case of Food Nutrient Ratio (Quantity). I may eliminate Food and Food Ratio constraint to simplify gui.
+Interface is a bit more complex. Hopefully, code is easier to understand and modify.

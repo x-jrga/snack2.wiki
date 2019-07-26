@@ -1,0 +1,1 @@
+Snack needs export and import functionality that will allow users easily share their favorite food mixes. I am thinking of using a text file. What would be best way to share that data?

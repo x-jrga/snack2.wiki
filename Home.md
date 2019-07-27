@@ -1,4 +1,4 @@
-Hopefully, code is easier to understand and modify.
+Code will be easier to understand and modify.
 
 * I usually specify only a few constraints.
 * Fiber, complete protein, calories and saturated fat constraints are good ones to use.

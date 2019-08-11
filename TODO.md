@@ -2,7 +2,7 @@
 <br>
 ✓ Refactor code, reorganize, rename variables, methods, etc.
 <br>
-✓ Adjust column size - food nutrient ratio constraint table
+~✓ Adjust column size - food nutrient ratio constraint table~
 <br>
 ✓ Adjust column size - nutrient ratio constraint table
 <br>

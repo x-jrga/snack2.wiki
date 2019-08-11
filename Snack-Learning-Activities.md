@@ -6,3 +6,9 @@ Add three of your favorite food to Snack's Food List.
 
 ### Activity #3
 Create three mixes that provide 2000 Kcals.
+
+### Activity #4
+Calculate what your sodium intake is.
+
+
+

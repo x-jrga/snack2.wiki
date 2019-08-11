@@ -1,3 +1,5 @@
+✓ Test application
+<br>
 ✓ Refactor code, reorganize, rename variables, methods, etc.
 <br>
 ✓ Adjust column size - food nutrient ratio constraint table

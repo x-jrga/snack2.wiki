@@ -10,5 +10,5 @@ Create three mixes that provide 2000 Kcals.
 ### Activity #4
 Calculate what your sodium and saturated fat intake is.
 
-
-
+### Activity #5
+Create three mixes that provide 60 grams of dietary fiber and 100 grams of protein.

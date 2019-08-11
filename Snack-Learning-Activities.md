@@ -2,4 +2,4 @@
 Find ten mixes that provide 60 grams of dietary fiber. 
 
 ### Activity #2
-Add ten of your favorite food to Snack's Food List
+Add ten of your favorite food to Snack's Food List.

@@ -1,8 +1,8 @@
 ### Activity #1
-Find three mixes that provide 60 grams of dietary fiber. 
+Create three mixes that provide 60 grams of dietary fiber. 
 
 ### Activity #2
 Add three of your favorite food to Snack's Food List.
 
 ### Activity #3
-Find three mixes that provide 2000 Kcals. 
+Create three mixes that provide 2000 Kcals.

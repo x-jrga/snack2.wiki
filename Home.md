@@ -1,4 +1,4 @@
-Code will be easier to understand and modify.
+A bit of information about Snack and its use:
 
 * I usually specify only a few constraints.
 * Fiber, complete protein and calories constraints are good ones to use.

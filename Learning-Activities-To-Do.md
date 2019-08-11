@@ -1,1 +1,1 @@
-1. Find ten mixes that provide 60 grams of fiber.
+1. Find ten mixes that provide 60 grams of fiber. 

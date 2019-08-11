@@ -9,3 +9,7 @@
 ✓ Adjust column size - nutrient constraint table
 <br>
 ✓ Adjust column size - mix list on food journal tab
+<br>
+✓ Come up with examples
+<br>
+✓ Prepare documentation

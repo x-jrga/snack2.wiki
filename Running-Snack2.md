@@ -10,6 +10,7 @@
 > chmod 700 *.sh <br>
 > ./startDatabase.sh &
 4. Run snack2 application
+> cd ../../Snack2-1.0-SNAPSHOT/ <br>
 > java -jar Snack2-1.0-SNAPSHOT.jar
 5. Exit snack2 application
 > Click on Exit

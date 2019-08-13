@@ -3,6 +3,7 @@
 1. Clone Snack
 > git clone https://github.com/x-jrga/snack2.git
 2. Build and package Snack
+> cd snack2 <br>
 > mvn package
 3. Start database
 > cd data <br>

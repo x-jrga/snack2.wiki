@@ -15,4 +15,5 @@
 5. Exit snack2 application
 > Click on Exit
 6. Stop database
+> cd ../snack2/data <br>
 > ./stopDatabase.sh

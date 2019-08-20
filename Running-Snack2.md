@@ -1,4 +1,4 @@
-### During development on linux you could follow the steps below 
+### During development on linux you could follow the steps below:
 
 1. Clone Snack
 > git clone https://github.com/x-jrga/snack2.git

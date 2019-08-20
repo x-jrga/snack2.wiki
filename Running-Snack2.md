@@ -17,3 +17,5 @@
 6. Stop database
 > cd ../snack2/data <br>
 > ./stopDatabase.sh
+
+You would only follow these steps during development. 

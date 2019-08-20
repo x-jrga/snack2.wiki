@@ -8,6 +8,6 @@
 
 ✓ I wanted to use and summarize as many nutrients as possible to get the most complete view of a food mix but nutritional food labels will not have all that information. It would be information overload to most people.
 
-✓ I use it a a guidance system. I do whatever it tells me and wait for results. Having a basic understanding of nutrition concepts would help much.
+✓ I use it as a guidance system. I do whatever it tells me and wait for results. Having a basic understanding of nutrition concepts would help much.
 
 ✓ Talk to a doctor or registered dietitian before making changes to a diet. They are the experts.

@@ -11,3 +11,5 @@
 ✓ I use it as a guidance system. I do whatever it tells me and wait for results. Having a basic understanding of nutrition concepts would help much.
 
 ✓ Talk to a doctor or registered dietitian before making changes to a diet. They are the experts.
+
+✓ Follow the recommended dietary guidelines prepared by medical and nutrition organizations

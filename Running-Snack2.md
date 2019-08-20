@@ -18,4 +18,4 @@
 > cd ../snack2/data <br>
 > ./stopDatabase.sh
 
-You would only follow these steps during development. 
+You would only follow these steps during development. If you download snack from sourceforge you would just need to run jar file (double click on windows).

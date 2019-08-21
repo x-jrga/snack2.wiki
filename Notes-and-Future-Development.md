@@ -16,4 +16,4 @@
 
 ✓ I am satisfied with the results. It works great for me.
 
-✓ This is just my random thought. I think there is a sweet spot where person will not feel hungry but still lose body fat. 
+✓ This is just my random thought. I think there is a sweet spot where person will not feel hungry but still lose body fat and that, makes sticking to a eating pattern so much easier.

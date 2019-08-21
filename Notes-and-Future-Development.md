@@ -15,3 +15,5 @@
 ✓ It takes time to learn how to use.
 
 ✓ I am satisfied with the results. It works great for me.
+
+✓ This is just my random thought. I think there is a sweet spot where person will not feel hungry but still lose body fat. 

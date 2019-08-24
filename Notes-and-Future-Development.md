@@ -4,7 +4,7 @@
 
 ✓ I wanted to use and summarize as many nutrients as possible to get the most complete view of a food mix but nutritional food labels will not have all that information. It would be information overload to most people.
 
-✓ I use it as a guidance system. I do whatever it tells me and wait for results. Having a basic understanding of nutrition concepts will help much. 
+✓ I use it as a guidance system. I specify nutrient levels and then I do whatever it tells me and I wait for results. Having a basic understanding of nutrition concepts will help much. 
 
 ✓ Spread out food intake evenly through out the day. 
 
@@ -12,7 +12,7 @@
 
 ✓ Follow the recommended dietary guidelines prepared by medical and nutrition organizations
 
-✓ It takes time to learn how to use.
+✓ It takes time to learn how to use Snack.
 
 ✓ I am satisfied with the results. It works great for me.
 

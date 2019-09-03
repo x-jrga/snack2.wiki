@@ -1,1 +1,1 @@
-After development is complete a snack user can always plug in other users' data/database directory to see others' food list and mixes. User would package current database, move it out of the way and plug in the new one.
+After database development is complete a snack user can always plug in other users' data/database directory to see others' food list and mixes. User would package current database, move it out of the way and plug in the new one.

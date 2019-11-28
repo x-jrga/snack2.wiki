@@ -8,7 +8,7 @@
 3. Start database
 > cd data <br>
 > chmod 700 *.sh <br>
-> ./startDatabase.sh &
+> ./startDatabase.sh & <br>
 > (You would need to change the connection type in connection.properties file in resources directory)
 4. Run snack2 application
 > cd ../../Snack2-1.0-SNAPSHOT/ <br>

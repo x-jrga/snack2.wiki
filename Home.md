@@ -12,5 +12,5 @@ A bit of information about Snack and its use:
 
   > adding extra food items
 * Any food item (diet or not) that has a nutritional label will work.
-* [Latest Gui Screenshot](https://x-jrga.github.io/snack2/images/screenshot.gif)
+* [Latest Gui Screenshot](https://x-jrga.github.io/snack2/images/0.png)
 * [Running Snack](Running-Snack2)

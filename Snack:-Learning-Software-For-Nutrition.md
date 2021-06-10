@@ -1,0 +1,1 @@
+![Snack screnshot](https://xjrga.github.io/snack/images/screenshot.gif)

@@ -1,4 +1,5 @@
-# Welcome to Snack ### Understand your food intake
+# Welcome to Snack 
+### Understand your food intake
 
 ![Snack screnshot](https://xjrga.github.io/snack/images/screenshot.gif)
 

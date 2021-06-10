@@ -1,7 +1,4 @@
-✓ Test application
+✓ New logo
 <br>
-✓ Refactor code, reorganize, rename variables, methods, etc.
+✓ Update documentation and screenshots
 <br>
-✓ Come up with examples
-<br>
-✓ Prepare documentation

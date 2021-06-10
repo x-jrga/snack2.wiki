@@ -1,6 +1,6 @@
-✓ Update documentation and screenshots
-<br>
 ✓ Waiting for user test feedback
+<br>
+✓ Update documentation and screenshots (Outsource)
 <br>
 ✓ New logo (Outsource)
 <br>

@@ -2,7 +2,7 @@ YOU ARE MOST WELCOME TO PARTICIPATE.
 
 ✓ Project import and export functionality
 <br>
-✓ Waiting for user test feedback and usability
+✓ Improving usability and waiting for user test feedback
 <br>
 ✓ Update documentation and screenshots (Outsource)
 <br>

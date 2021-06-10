@@ -4,3 +4,5 @@
 <br>
 ✓ New logo (Outsource)
 <br>
+✓ Social media (Outsource)
+<br>

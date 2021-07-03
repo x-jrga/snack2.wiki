@@ -1,5 +1,8 @@
 ### Snack: Learning Software For Nutrition
 
+# Welcome to Snack 
+> Understand your food intake
+
 ***
 
 Snack is learning software for nutrition, a meal design tool and calculator that could facilitate achieving your health goals and objectives by first helping you understand your food intake and second by allowing you to create new food combinations that meet specific requirements.

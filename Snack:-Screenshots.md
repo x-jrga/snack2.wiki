@@ -3,5 +3,5 @@
 ***
 
 ![Snack Screenshot](https://xjrga.github.io/snack/images/screenshot.gif)
-### PotatoSql Screenshot
+### Snack Screenshot
 

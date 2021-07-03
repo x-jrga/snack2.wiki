@@ -1,4 +1,4 @@
-# Snack: Learning Software For Nutrition
+## Snack: Learning Software For Nutrition
 
 ### Welcome to Snack
 

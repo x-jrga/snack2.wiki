@@ -1,4 +1,4 @@
-YOU ARE MOST WELCOME TO PARTICIPATE.
+You are most welcome to participate
 
 ✓ Project import and export functionality
 <br>

@@ -61,6 +61,39 @@
 
 ***
 
+![Snack Screenshot](https://xjrga.github.io/snack/images/snack640_foodcategory.png)
+### Snack Screenshot: Food Category
+
+***
+
+![Snack Screenshot](https://xjrga.github.io/snack/images/snack640_foodjournal.png)
+### Snack Screenshot: Food Journal
+
+***
+
+![Snack Screenshot](https://xjrga.github.io/snack/images/snack640_foodlist.png)
+### Snack Screenshot: Food List
+
+***
+
+
+![Snack Screenshot](https://xjrga.github.io/snack/images/snack640_mixcomparison.png)
+### Snack Screenshot: Mix Comparison
+
+***
+
+
+![Snack Screenshot](https://xjrga.github.io/snack/images/snack640_nutrientlookup.png)
+### Snack Screenshot: Nutrient Lookup
+
+***
+
+
+![Snack Screenshot](https://xjrga.github.io/snack/images/snack640_rdacheck.png)
+### Snack Screenshot: Rda Check
+
+***
+
 
 
 

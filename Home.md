@@ -1,7 +1,5 @@
 ## Snack: Learning Software For Nutrition
 
-### Welcome to Snack
-
 ***
 
 ### Understand your food intake

@@ -12,3 +12,5 @@ Snack's author original goal was to build an easy to use tool that would improve
 This software is now available to the whole world (7.674 billion people) for free.
 
 I expect it to get analyzed, tested, copied, customized, improved and recreated.
+
+The idea for this sofware was conceived in 1995. I had to wait a few years to complete project.

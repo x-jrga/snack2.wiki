@@ -12,3 +12,6 @@ My goal was to improve my diet and health so I wrote this software program to do
 This software is now available to the whole world (7.674 billion people) for free.
 
 I expect it to get analyzed, tested, copied, customized, improved and recreated.
+
+Snack's author original goal was to build an easy to use tool that would improve his diet, nutrition and health. In the case of Snack's author, Snack software enhanced his decision making. It is meant to be used like a compass.
+

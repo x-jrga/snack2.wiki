@@ -13,4 +13,4 @@ This software is now available to the whole world (7.674 billion people) for fre
 
 I expect it to get analyzed, tested, copied, customized, improved and recreated.
 
-The idea for this sofware was conceived in 1995. I had to wait a few years to complete project.
+The idea for this sofware was conceived in 1995 in my quantitative methods class. As you can see, I had to wait a few years to complete the project and it was worth it.

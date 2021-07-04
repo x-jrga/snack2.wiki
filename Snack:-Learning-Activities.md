@@ -1,3 +1,7 @@
+### Snack: Learning Software For Nutrition
+
+***
+
 ### Activity #1
 Create three mixes that provide 40 grams of dietary fiber. 
 

@@ -11,4 +11,4 @@ The classic diet problem:
 
 Snack's author is happy and honored to have:
 * been able to replicate the toy model
-* created the software that creates diet problem linear programming models
+* created the software that creates diet models

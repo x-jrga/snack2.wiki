@@ -16,3 +16,7 @@ Calculate what your sodium and saturated fat intake is.
 
 ### Activity #5
 Create three mixes that provide 40 grams of dietary fiber and 50 grams of protein.
+
+### Activity #6 (Advanced): 
+Double check generated linear programming models using [lpsolve](https://sourceforge.net/projects/lpsolve/)
+

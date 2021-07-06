@@ -1,3 +1,7 @@
+### Snack: Learning Software For Nutrition
+
+***
+
 The classic diet problem:
 
 * involves minimizing the cost of supplying patients with required nutrients

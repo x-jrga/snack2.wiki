@@ -16,3 +16,5 @@ You are most welcome to participate
 <br>
 ✓ Wikipedia (Outsource)
 <br>
+
+I think Snack will be more useful, easier to understand and work with if it minimizes digestible energy instead of gross energy. I am currently working on making those changes. I will add two more result fields: 'energy, digestible' and 'energy, no protein'. Gross energy includes calories from fiber which the body can not use so they should be ignored.

@@ -1,5 +1,3 @@
-### Snack: Learning Software For Nutrition
-
 ***
 ### Entity Relational Diagram
 

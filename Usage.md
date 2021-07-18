@@ -37,3 +37,9 @@ You will feel and notice the changes. Once you get a solution that works for you
 * Food scale
 * Measuring spoons and cups
 * Graduated beakers
+
+### Suggestions
+* Follow Dietary Guidelines and Recommendations created by Health Organizations
+* Speak with your doctor before starting a new diet or exercise program
+
+

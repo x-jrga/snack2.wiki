@@ -1,7 +1,9 @@
 ### Snack and Its Use
 
-* These are simple examples
-* I usually specify only a few constraints
+These are simple examples
+
+I usually specify only a few constraints
+
 * Fiber, complete protein and calories constraints are good ones to start with
 * Snack will always give you the food combination that is lowest in calories
 * Snack may find the solution unfeasible

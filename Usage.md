@@ -1,7 +1,6 @@
 ### Snack and Its Use
 
 These are simple examples
-
 I usually specify only a few constraints
 
 * Fiber, complete protein and calories constraints are good ones to start with

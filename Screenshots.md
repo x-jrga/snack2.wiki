@@ -2,7 +2,7 @@
 
 ***
 
-![Snack Screenshot](https://xjrga.github.io/snack/images/screenshot.gif)
+![Snack Screenshot](https://raw.githubusercontent.com/xjrga/xjrga.github.io/master/snack/images/screenshot.gif)
 ### Snack Screenshot: Creating an easy mix
 
 ***

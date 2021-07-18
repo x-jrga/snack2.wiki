@@ -1,10 +1,5 @@
-### Snack: Learning Software For Nutrition
-
-***
-
-![Snack Screenshot](https://raw.githubusercontent.com/xjrga/xjrga.github.io/master/snack/images/screenshot.gif)
 ### Snack Screenshot: Creating an easy mix
-
+![Snack Screenshot](https://raw.githubusercontent.com/xjrga/xjrga.github.io/master/snack/images/screenshot.gif)
 ***
 
 ![Snack Screenshot](https://raw.githubusercontent.com/xjrga/xjrga.github.io/master/snack/images/snack650_newitem.gif)

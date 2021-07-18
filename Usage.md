@@ -32,4 +32,11 @@ I usually specify only a few constraints
 * Check vital signs (body temperature, pulse rate. respiration rate, blood pressure)
 * Have blood lab work done every few months to track changes
 
+When trying to lose a few pounds as recommended by the experts, we must pay attention to the gap. The gap is the difference between the calorie intake where you don't gain or lose any weight (maintenance point) and whatever other calorie intake you compare it with. The larger the calorie gap you choose the harder it becomes to continue and the faster you could reach optimal weight. There are biological and psychological reasons for this. It is a tradeoff between discomfort and time (more discomfort, less time it takes to reach goal and viceversa). That is one of the reasons why experts recommend taking a gradual, lifelong approach to this process. Exercise increases the gap. If calorie intake is greater than maintenance point calorie intake then extra energy will accumulate as fat. The larger the reserve the longer it will take to deplete it.
 
+You will feel and notice the changes. Once you get a solution that works for you then it is just a matter of patience, time and just a little discipline (I am assuming you have the right materials and equipment to work with). I learned much going through this process and got wonderful rewards attaining one small goal at a time. This is what I have experienced and I had much fun doing this.
+
+### Things that may be useful in the kitchen
+* Food scale
+* Measuring spoons and cups
+* Graduated beakers

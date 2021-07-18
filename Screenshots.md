@@ -7,45 +7,45 @@
 
 ***
 
-![Snack Screenshot](https://xjrga.github.io/snack/images/snack650_main.png)
+![Snack Screenshot](https://raw.githubusercontent.com/xjrga/xjrga.github.io/master/snack/images/snack650_main.png)
 ### Snack Screenshot: Energy
 
 ***
 
-![Snack Screenshot](https://xjrga.github.io/snack/images/snack650_protein.png)
+![Snack Screenshot](https://raw.githubusercontent.com/xjrga/xjrga.github.io/master/snack/images/snack650_protein.png)
 ### Snack Screenshot: Protein
 
 ***
 
-![Snack Screenshot](https://xjrga.github.io/snack/images/snack650_fats.png)
+![Snack Screenshot](https://raw.githubusercontent.com/xjrga/xjrga.github.io/master/snack/images/snack650_fats.png)
 ### Snack Screenshot: Fats
 
 ***
 
 
-![Snack Screenshot](https://xjrga.github.io/snack/images/snack650_carbs.png)
+![Snack Screenshot](https://raw.githubusercontent.com/xjrga/xjrga.github.io/master/snack/images/snack650_carbs.png)
 ### Snack Screenshot: Carbohydrate
 
 ***
 
 
-![Snack Screenshot](https://xjrga.github.io/snack/images/snack650_vitamins.png)
+![Snack Screenshot](https://raw.githubusercontent.com/xjrga/xjrga.github.io/master/snack/images/snack650_vitamins.png)
 ### Snack Screenshot: Vitamins
 
 ***
 
 
-![Snack Screenshot](https://xjrga.github.io/snack/images/snack650_minerals.png)
+![Snack Screenshot](https://raw.githubusercontent.com/xjrga/xjrga.github.io/master/snack/images/snack650_minerals.png)
 ### Snack Screenshot: Minerals
 
 ***
 
-![Snack Screenshot](https://xjrga.github.io/snack/images/snack650_electrolytes.png)
+![Snack Screenshot](https://raw.githubusercontent.com/xjrga/xjrga.github.io/master/snack/images/snack650_electrolytes.png)
 ### Snack Screenshot: Electrolytes
 
 ***
 
-![Snack Screenshot](https://xjrga.github.io/snack/images/snack650_water.png)
+![Snack Screenshot](https://raw.githubusercontent.com/xjrga/xjrga.github.io/master/snack/images/snack650_water.png)
 ### Snack Screenshot: Water
 
 ***

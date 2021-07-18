@@ -100,12 +100,15 @@
 ***
 
 ![Snack Screenshot](https://raw.githubusercontent.com/xjrga/xjrga.github.io/master/snack/images/snack650_foodjournal_model.png)
-### Snack Screenshot: This is the linear programming model. 
+### Snack Screenshot: We are on the food journal's model tab. This is the linear programming model. 
 
 If you are interested you can run this on [lpsolve](https://sourceforge.net/projects/lpsolve/) to double check results.
 
 ***
+![Snack Screenshot](https://raw.githubusercontent.com/xjrga/xjrga.github.io/master/snack/images/snack650_foodjournal_note.png)
+### Snack Screenshot: We are on the food journal's note tab.
 
+***
 
 
 

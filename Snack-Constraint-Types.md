@@ -18,4 +18,6 @@ A caveat, software may not use specified constraint. Software always picks lowes
 
 "Nutrient Ratio" constraint is used to specify how much of a nutrient in the mix should be compared to another nutrient. It is used in conjunction with another constraint.
 
+***
+
 When no solution exists which satisfies all the constraints specified, Snack will show "No Feasible Solution" message

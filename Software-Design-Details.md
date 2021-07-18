@@ -29,8 +29,8 @@
 4. $ ./startDatabase.sh
 5. java -jar Snack-650.jar
 6. Use your favorite database software to connect to database server
-> driver -> org.hsqldb.jdbc.JDBCDriver (found in hsqldb.jar)
-> url -> jdbc:hsqldb:hsql://localhost/database
+> * driver -> org.hsqldb.jdbc.JDBCDriver (found in hsqldb.jar)
+> * url -> jdbc:hsqldb:hsql://localhost/database
 7. Shutdown Snack (On menu: Program -> Exit)
 
 

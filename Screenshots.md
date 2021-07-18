@@ -37,9 +37,6 @@
 ### Snack Screenshot: Food Category
 ![Snack Screenshot](https://raw.githubusercontent.com/xjrga/xjrga.github.io/master/snack/images/snack650_foodcategory.png)
 ***
-### Snack Screenshot: Food Journal
-![Snack Screenshot](https://raw.githubusercontent.com/xjrga/xjrga.github.io/master/snack/images/snack650_foodjournal_energy.png)
-***
 ### Snack Screenshot: Food List
 ![Snack Screenshot](https://raw.githubusercontent.com/xjrga/xjrga.github.io/master/snack/images/snack650_foodlist.png)
 ***
@@ -52,12 +49,15 @@
 ### Snack Screenshot: Rda Check
 ![Snack Screenshot](https://raw.githubusercontent.com/xjrga/xjrga.github.io/master/snack/images/snack650_rdacheck.png)
 ***
-### Snack Screenshot: We are on the food journal's model tab. 
+### Snack Screenshot: Food Journal Energy Tab
+![Snack Screenshot](https://raw.githubusercontent.com/xjrga/xjrga.github.io/master/snack/images/snack650_foodjournal_energy.png)
+***
+### Snack Screenshot: Food Journal Model Tab
 ![Snack Screenshot](https://raw.githubusercontent.com/xjrga/xjrga.github.io/master/snack/images/snack650_foodjournal_model.png)
 * This is the linear programming model. 
 * If you are interested you can run this on [lpsolve](https://sourceforge.net/projects/lpsolve/) to double check results.
 ***
-### Snack Screenshot: We are on the food journal's note tab.
+### Snack Screenshot: Food Journal Note Tab.
 ![Snack Screenshot](https://raw.githubusercontent.com/xjrga/xjrga.github.io/master/snack/images/snack650_foodjournal_note.png)
 ***
 

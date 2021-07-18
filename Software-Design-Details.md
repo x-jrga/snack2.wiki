@@ -1,4 +1,3 @@
-***
 ### Entity Relational Diagram
 
 ![Entity Relational Diagram](https://xjrga.github.io/snack/images/snack_idef1x.png)

@@ -51,45 +51,45 @@
 ***
 
 
-![Snack Screenshot](https://xjrga.github.io/snack/images/snack650_cost.png)
+![Snack Screenshot](https://raw.githubusercontent.com/xjrga/xjrga.github.io/master/snack/images/snack650_cost.png)
 ### Snack Screenshot: Cost
 
 ***
 
-![Snack Screenshot](https://xjrga.github.io/snack/images/snack650_glycemic.png)
+![Snack Screenshot](https://raw.githubusercontent.com/xjrga/xjrga.github.io/master/snack/images/snack650_glycemic.png)
 ### Snack Screenshot: Glycemic
 
 ***
 
-![Snack Screenshot](https://xjrga.github.io/snack/images/snack640_foodcategory.png)
+![Snack Screenshot](https://raw.githubusercontent.com/xjrga/xjrga.github.io/master/snack/images/snack650_foodcategory.png)
 ### Snack Screenshot: Food Category
 
 ***
 
-![Snack Screenshot](https://xjrga.github.io/snack/images/snack640_foodjournal.png)
+![Snack Screenshot](https://raw.githubusercontent.com/xjrga/xjrga.github.io/master/snack/images/snack650_foodjournal_energy.png)
 ### Snack Screenshot: Food Journal
 
 ***
 
-![Snack Screenshot](https://xjrga.github.io/snack/images/snack640_foodlist.png)
+![Snack Screenshot](https://raw.githubusercontent.com/xjrga/xjrga.github.io/master/snack/images/snack650_foodlist.png)
 ### Snack Screenshot: Food List
 
 ***
 
 
-![Snack Screenshot](https://xjrga.github.io/snack/images/snack640_mixcomparison.png)
+![Snack Screenshot](https://raw.githubusercontent.com/xjrga/xjrga.github.io/master/snack/images/snack650_mixcomparison.png)
 ### Snack Screenshot: Mix Comparison
 
 ***
 
 
-![Snack Screenshot](https://xjrga.github.io/snack/images/snack640_nutrientlookup.png)
+![Snack Screenshot](https://raw.githubusercontent.com/xjrga/xjrga.github.io/master/snack/images/snack650_nutrientlookup.png)
 ### Snack Screenshot: Nutrient Lookup
 
 ***
 
 
-![Snack Screenshot](https://xjrga.github.io/snack/images/snack640_rdacheck.png)
+![Snack Screenshot](https://raw.githubusercontent.com/xjrga/xjrga.github.io/master/snack/images/snack650_rdacheck.png)
 ### Snack Screenshot: Rda Check
 
 ***

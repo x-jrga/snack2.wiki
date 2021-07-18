@@ -7,6 +7,11 @@
 
 ***
 
+![Snack Screenshot](https://raw.githubusercontent.com/xjrga/xjrga.github.io/master/snack/images/snack650_newitem.gif)
+### Snack Screenshot: Add a new item to food list
+
+***
+
 ![Snack Screenshot](https://raw.githubusercontent.com/xjrga/xjrga.github.io/master/snack/images/snack650_main.png)
 ### Snack Screenshot: Energy
 

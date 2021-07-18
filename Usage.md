@@ -28,3 +28,16 @@ Get a solution from Snack (food items and quantities)
 Try it out for at least a week
 
 If it works for you keep, if not, make adjustments, recalculate, get updated solution and try it again
+
+### The Way I Track Progress
+
+* Check body weight
+* Check body fat (I just do a quick check)
+* Pay attention to daily energy level
+* Pay attention to digestive system changes
+* Pay attention to mood changes
+* Pay attention to mental performance
+* Check vital signs (body temperature, pulse rate. respiration rate, blood pressure)
+* Have blood lab work done every few months to track changes
+
+

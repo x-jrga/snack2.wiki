@@ -7,7 +7,7 @@
 
 ***
 
-![Snack Screenshot](https://xjrga.github.io/snack/images/snack650_energy.png)
+![Snack Screenshot](https://xjrga.github.io/snack/images/snack650_main.png)
 ### Snack Screenshot: Energy
 
 ***

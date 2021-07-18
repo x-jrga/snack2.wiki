@@ -31,3 +31,5 @@ I would like to add a bit of essential fatty acids (alpha-linolenic acid and lin
 ***
 
 When no solution exists which satisfies all the constraints specified, Snack will show "No Feasible Solution" message
+
+In this example, we have asked Snack to calculate how much apple we would need to fulfill two requirements, first requirement is that mix have 40 grams of fiber and second that mix have less than 20 grams of fiber.

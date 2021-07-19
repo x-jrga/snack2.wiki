@@ -1,5 +1,7 @@
 ### Snack and Its Use
 
+***
+
 Snack is meant to be used like a compass. 
 
 ***

@@ -2,7 +2,10 @@
 
 ***
 
-Snack is meant to be used like a compass. 
+Snack is:
+* not required at all for people to improve their diet, nutrition and health
+* meant to be used like a compass
+* may enhance your decision making
 
 ***
 

@@ -5,7 +5,7 @@ Snack is:
 
 ***
 
-Usage tips
+### Usage tips
 
 I usually specify only a few constraints
 

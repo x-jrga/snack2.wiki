@@ -7,7 +7,7 @@ Snack is:
 
 Snack can be used for many different purposes. One of those is to help people keep their weight stable, another is to verify that a diet contains the essential nutrients.
 
-One of the things that I would do as a new user to get an idea of where I stand nutrition wise (after learning how to use software) would be to enter the food items and quantities I consume in a typical day. To do that user will need to know the nutrition facts for each of the food items and the amounts consumed. Snack will then calculate things and give you a report. A registered dietitian will usually do this for you. 
+One of the things that I would do as a new user to get an idea of where I stand nutrition wise (after learning how to use software) would be to enter the food items and quantities I consume in a typical day. To do that, user will need to know the nutrition facts for each of the food items and the amounts consumed. Snack will then calculate things and give you a report. A registered dietitian will usually do this for you. 
 
 Everybody has different calorie budget that they need to stick to keep their weight stable.
 

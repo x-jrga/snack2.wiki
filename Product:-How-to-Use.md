@@ -5,7 +5,7 @@ Snack is:
 
 ***
 
-These are simple examples
+Usage tips
 
 I usually specify only a few constraints
 

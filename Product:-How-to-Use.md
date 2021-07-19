@@ -1,5 +1,3 @@
-### Snack and Its Use
-
 ***
 
 Snack is:

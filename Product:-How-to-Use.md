@@ -1,4 +1,9 @@
 ### Snack and Its Use
+
+Snack is meant to be used like a compass. 
+
+***
+
 These are simple examples
 
 I usually specify only a few constraints

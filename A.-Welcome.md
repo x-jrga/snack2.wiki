@@ -1,1 +1,1 @@
-Welcome to Snack project. Bienvenidos al projecto Snack.
+Welcome to Snack project. Bienvenidos al proyecto Snack.

@@ -3,7 +3,7 @@
 ***
 ### Snack Screenshot: Add a new item to food list
 ![Snack Screenshot](https://raw.githubusercontent.com/xjrga/xjrga.github.io/master/snack/images/snack650_newitem.gif)
-* A food item may appear more than once on food list if it is in more than one category.
+* A food item may appear more than once on food list if it is in more than one category. Food item will appear once on food list in next release.
 ***
 ### Snack Screenshot: Energy
 ![Snack Screenshot](https://raw.githubusercontent.com/xjrga/xjrga.github.io/master/snack/images/snack650_main.png)

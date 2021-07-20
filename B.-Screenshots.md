@@ -34,7 +34,7 @@
 ***
 ### Snack Screenshot: Glycemic
 ![Snack Screenshot](https://raw.githubusercontent.com/xjrga/xjrga.github.io/master/snack/images/snack650_glycemic.png)
-* I do not have the glycemic index for chicken or the veggies so it shows as zero.
+* I do not have the glycemic index for the veggies so it shown as zero.
 ***
 ### Snack Screenshot: Food Category
 ![Snack Screenshot](https://raw.githubusercontent.com/xjrga/xjrga.github.io/master/snack/images/snack650_foodcategory.png)

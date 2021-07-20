@@ -1,8 +1,7 @@
 Snack is:
-* not required at all for people to improve their diet, nutrition and health
 * meant to be used like a compass
 * may enhance your decision making
-
+* not required at all for people to improve their diet, nutrition and health
 ***
 
 Snack is an advanced calorie calculator and it can be used for many different purposes. One of those is to verify that a diet contains the essential nutrients in the proper amounts. That is important because it is related to a long, healthy, productive life.

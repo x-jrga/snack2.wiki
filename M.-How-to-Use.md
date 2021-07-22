@@ -3,7 +3,7 @@ Snack is:
 * may enhance your decision making
 * not required at all for people to improve their diet, nutrition and health
 ***
-Snack is an advanced calorie calculator and it can be used for many different purposes. One of those is to verify that a diet contains the essential nutrients in the proper amounts. That is important because it is related to a long, healthy, productive life.
+Snack is an advanced calorie calculator and it can be used for many different purposes. One of those is to verify that a diet contains the essential nutrients in the proper amounts. This verification is important because it is related to a long, healthy, productive life.
 ***
 One of the things that I would do as a new user to get an idea of where I stand nutrition wise (after learning how to use software) would be to enter the food items and quantities I consume in a typical day. To do that, user will need to know the nutrition facts for each of the food items and the amounts consumed. Snack will then calculate things and give you a report. A registered dietitian will usually do this for you. 
 ***

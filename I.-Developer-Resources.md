@@ -22,7 +22,7 @@
 *  [maven](https://maven.apache.org/)
 *  [hsqldb](http://hsqldb.org/)
 
-### Other Food and Nutrition Software
+### Other Food and Nutrition Software Available
 *  [International Network of Food Data Systems (INFOODS)](http://www.fao.org/infoods/infoods/software-tools/en/)
 
 

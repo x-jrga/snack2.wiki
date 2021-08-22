@@ -22,4 +22,7 @@
 *  [maven](https://maven.apache.org/)
 *  [hsqldb](http://hsqldb.org/)
 
+### Other Food and Nutrition Software
+*  [infoods](http://www.fao.org/infoods/infoods/software-tools/en/)
+
 

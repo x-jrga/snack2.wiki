@@ -25,4 +25,6 @@
 ### Other Food and Nutrition Software
 *  [International Network of Food Data Systems (INFOODS)](http://www.fao.org/infoods/infoods/software-tools/en/)
 
+I wonder if any of these software use linear programming to solve the nutrient quantity math problem.
+
 

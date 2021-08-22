@@ -23,6 +23,6 @@
 *  [hsqldb](http://hsqldb.org/)
 
 ### Other Food and Nutrition Software
-*  [infoods](http://www.fao.org/infoods/infoods/software-tools/en/)
+*  [International Network of Food Data Systems (INFOODS)](http://www.fao.org/infoods/infoods/software-tools/en/)
 
 

@@ -11,4 +11,4 @@ Snack's author original goal was to build an easy to use tool that would improve
 
 This software is now available to the whole world (7.674 billion people) for **free**.
 
-**I do not think there is better nutrition software than this. I hope I am proven wrong so I can learn from it. There are many things that can be improved by making them more efficient or user friendly.**
+**I do not think there is better nutrition software than this.**I hope I am proven wrong so I can learn from it. There are many things that can be improved by making them more efficient or user friendly.

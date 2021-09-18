@@ -3,3 +3,5 @@
 ✓ What additional nutrients should Snack keep track of?
 
 ✓ What would be a useful feature?
+
+✓ What is the operational definition of a good diet in terms of nutrients or food types?

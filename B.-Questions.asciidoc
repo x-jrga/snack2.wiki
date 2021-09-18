@@ -1,3 +1,3 @@
-✓ Health experts talk about eating a varied diet. How do we measure food variety?
+✓ Health experts talk about eating a varied diet. How do we measure food variety? If there was a metric, Snack would be able to calculate a variety score for each mix and user would know if his/her food mix has enough variety.  
 
 ✓ What additional nutrients should Snack keep track of?

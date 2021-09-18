@@ -1,2 +1,2 @@
-✓ Health experts talk about eating a varied diet. How do we measure food variety?
-✓ What additional nutrients should Snack track?
+* ✓ Health experts talk about eating a varied diet. How do we measure food variety?
+* ✓ What additional nutrients should Snack track?

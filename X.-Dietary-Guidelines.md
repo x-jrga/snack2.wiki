@@ -10,3 +10,5 @@
 
 [2020 American Cancer Society Guideline on Diet and Physical Activity for Cancer Prevention](https://acsjournals.onlinelibrary.wiley.com/doi/full/10.3322/caac.21591#caac21591-tbl-0001)
 
+[ Evidence for the Role of Weight Management, Physical Activity, and Diet for the Prevention of Cancer by Site](https://acsjournals.onlinelibrary.wiley.com/doi/full/10.3322/caac.21591#caac21591-tbl-0002)
+

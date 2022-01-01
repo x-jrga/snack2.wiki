@@ -12,3 +12,4 @@
 
 [Evidence for the Role of Weight Management, Physical Activity, and Diet for the Prevention of Cancer by Cancer Site](https://acsjournals.onlinelibrary.wiley.com/doi/full/10.3322/caac.21591#caac21591-tbl-0002)
 
+[Nutrition for the Person with Cancer During Treatment](https://www.cancer.org/content/dam/cancer-org/cancer-control/en/booklets-flyers/nutrition-for-the-patient-with-cancer-during-treatment.pdf)

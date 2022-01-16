@@ -4,8 +4,6 @@
 <br>
 ✓ Update documentation and screenshots (Outsource)
 <br>
-✓ New logo (Outsource)
-<br>
 ✓ Social media (Outsource)
 <br>
 ✓ Wikipedia (Outsource)

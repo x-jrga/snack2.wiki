@@ -11,3 +11,5 @@ Snack is a **training program** designed to find lowest calorie food combination
 Snack's author original goal was to build an easy to use tool that would improve his diet, nutrition and health. In his case, Snack software enhanced his decision making and his diet, nutrition and health improved. It is meant to be used like a compass.
 
 This software is now available to the whole world (7.674 billion people) for **free**.
+
+*It needs looks-02 library which I have not been able to upload to repository for some strange reason but you can build it (looks-02) from github until problem is fixed*

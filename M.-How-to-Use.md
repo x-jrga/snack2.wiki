@@ -21,6 +21,8 @@ I usually specify only a few constraints
   * deleting constraints
   * adding extra food items
 * Any food item (diet or not) that has a nutritional label will work
+* Sometimes, if a ratio constraint seems to get ignored, you may need to need to add an extra nutrient constraint that specifies a quantity        
+  greater than one.
 
 
 ### Snack Solution Testing Process That I Follow

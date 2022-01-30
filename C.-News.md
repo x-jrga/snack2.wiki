@@ -1,1 +1,1 @@
-Version 650 of Snack was released. It is available at [sourceforge](https://sourceforge.net/projects/snackmix/).
+Version 670 of Snack was released. It is available at [software releases](https://xjrga.github.io/releases/).

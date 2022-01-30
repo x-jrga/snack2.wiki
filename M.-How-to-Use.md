@@ -22,7 +22,7 @@ I usually specify only a few constraints
   * adding extra food items
 * Any food item (diet or not) that has a nutritional label will work
 * Sometimes, if a _ratio constraint_ seems to get ignored, you may need to add an extra _nutrient constraint_ that specifies a quantity greater than one for _ratio constraint_ to go into effect.
-* The more equalities you add the model the pickier it gets.
+* The more equalities you add to the model the pickier it gets.
 * Use a mix of equalities and inequalities to build your model.
 
 ### Snack Solution Testing Process That I Follow

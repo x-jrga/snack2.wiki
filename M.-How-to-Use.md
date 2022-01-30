@@ -21,7 +21,7 @@ I usually specify only a few constraints
   * deleting constraints
   * adding extra food items
 * Any food item (diet or not) that has a nutritional label will work
-* Sometimes, if a _ratio constraint_ seems to get ignored, you may need to add a "greater than one" _nutrient constraint_ for _ratio constraint_ to go into effect.
+* Sometimes, if a _ratio constraint_ seems to get ignored, you may need to add a "greater than one" _nutrient constraint_ in order for _ratio constraint_ to go into effect.
 * The more equalities you add to the model the pickier it gets.
 * Use a mix of equalities and inequalities to build your model.
 

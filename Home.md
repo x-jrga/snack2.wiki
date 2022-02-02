@@ -13,5 +13,3 @@ Snack's author original goal was to build an easy to use tool that would improve
 This software is now available to the whole world (7.674 billion people) for **free**.
 
 Enjoy!
-
-*It needs looks-02 library which I have not been able to upload to repository for some strange reason but you can build it (looks-02) from github until problem is fixed*

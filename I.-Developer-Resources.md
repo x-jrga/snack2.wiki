@@ -1,4 +1,4 @@
-*It needs looks-02 library which I have not been able to upload to maven repository for some strange reason but you can build it (looks-02) from github until problem is fixed, if you want to build it.*
+*If you want to build Snack, it needs looks-02 library which I have not been able to upload to maven repository for some strange reason but you can build it (looks-02) from github until problem is fixed*
 
 ### Looking At Data in Database While Snack is Running
 1. cd snack/resources

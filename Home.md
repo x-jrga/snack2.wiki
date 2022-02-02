@@ -12,4 +12,4 @@ Snack's author original goal was to build an easy to use tool that would improve
 
 This software is now available to the whole world (7.674 billion people) for **free**.
 
-Enjoy!
+Welcome and enjoy!

@@ -1,4 +1,4 @@
-### Snack Screenshot: Dawn 135 (Current)
+### Snack Screenshot: Dawn 135 (Latest gui)
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack_680_using_dawn_135_theme.png)
 ***
 ### Snack Screenshot: Dawn 180

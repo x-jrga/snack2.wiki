@@ -7,3 +7,6 @@
 ### Snack Screenshot: Viewing results
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack_690_result_panels.gif)
 ***
+### Snack Screenshot: Function panels
+![Snack Screenshot](https://xjrga.github.io/snack/images/snack_690_function_panels.gif)
+***

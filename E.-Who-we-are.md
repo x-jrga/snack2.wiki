@@ -1,1 +1,1 @@
-Jorge Garcia de Alba "JR" designed and built Snack. He likes to write software, teach nutrition, calculate costs, went to school at University of Arizona, Texas A&M University and ITESM, loves to read and drink coffee, tries to eat healthy and exercises everyday. He also fluent in Spanish.
+Jorge Garcia de Alba "JR" designed and built Snack.

@@ -1,5 +1,5 @@
-### Snack Screenshot: Creating an easy mix
-![Snack Screenshot](https://raw.githubusercontent.com/xjrga/xjrga.github.io/master/snack/images/screenshot.gif)
+### Snack Screenshot: Creating a simple meal
+![Snack Screenshot](https://xjrga.github.io/snack/images/snack_690_simple_meal.gif)
 ***
 ### Snack Screenshot: Update food item
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack_690_update_food_item.gif)

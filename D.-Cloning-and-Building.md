@@ -4,6 +4,6 @@
 2. cd snack
 3. mvn clean package
 4. cd target
-5. unzip snack-690-app.zip
-6. cd snack-690
-7. java -jar snack-690.jar
+5. unzip snack-710-app.zip
+6. cd snack-710
+7. java -jar snack-710.jar

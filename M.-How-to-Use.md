@@ -24,6 +24,7 @@ I usually specify only a few constraints
 * Once in a while, a _ratio constraint_ may seem to not have an effect but an additional "greater than one" _nutrient constraint_ will enforce it.
 * The more equalities you add to the model the pickier it gets.
 * Use a mix of equalities and inequalities to build your model.
+* Easily exchange favorite mixes and food data. Data exchange document is exported to model directory.
 
 ### Snack Solution Testing Process That I Follow
 * Get a solution from Snack (food items and quantities)

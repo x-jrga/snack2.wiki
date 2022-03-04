@@ -15,4 +15,5 @@ Features
 * Calculate food quotient (FQ)
 * Convert percent daily value (%DV) to grams
 * Facilitate learning/teaching anyone with interest in nutrition
+* Easily exchange your favorite mixes and foods using a text file (xml document)
 * Is free and open source

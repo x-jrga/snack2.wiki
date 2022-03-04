@@ -1,1 +1,1 @@
-Build 730 of Snack was released. It is available at [software releases](https://xjrga.github.io/releases/).
+Build 740 of Snack was released. I am excited about it. It is available at [software releases](https://xjrga.github.io/releases/). Users can now easily exchange information! Let me know if you run into problems.

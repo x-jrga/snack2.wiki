@@ -1,5 +1,3 @@
-✓ Project import and export functionality
-<br>
 ✓ Improving usability and summarizing user test feedback
 <br>
 ✓ Update documentation and screenshots (Outsource)

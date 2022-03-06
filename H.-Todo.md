@@ -1,8 +1,0 @@
-✓ Improving usability and summarizing user test feedback
-<br>
-✓ Update documentation and screenshots (Outsource)
-<br>
-✓ Social media (Outsource)
-<br>
-✓ Wikipedia (Outsource)
-<br>

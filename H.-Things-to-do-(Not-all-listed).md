@@ -1,6 +1,6 @@
 ✓ Improve usability and summarize user test feedback
 <br>
-✓ Update documentation and screenshot
+✓ Update documentation and images
 <br>
 ✓ Social media
 <br>

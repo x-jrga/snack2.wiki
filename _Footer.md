@@ -1,1 +1,1 @@
-* [snack](https://github.com/xjrga/snack/wiki)
+.

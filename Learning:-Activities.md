@@ -54,3 +54,14 @@ I would like to add a bit of essential fatty acids (alpha-linolenic acid and lin
 When no solution exists which satisfies all the constraints specified, Snack will show "No Feasible Solution" message
 
 In this example, we have asked Snack to calculate how much apple we would need to fulfill two requirements, first requirement is that mix have 40 grams of fiber and second that mix have less than 20 grams of fiber.
+
+### Definitions
+
+* Energy, Gross (kcal): protein(g) * 4 + fat (g) * 9 + carbsbydifference (g) * 4 + alcohol (g) * 6.93
+* Energy, Digestible (kcal): protein(g) * 4 + fat (g) * 9 + digestiblecarbohydrate (g) * 4 + alcohol (g) * 6.93
+* Energy, No Protein (kcal): fat (g) * 9 + digestiblecarbohydrate (g) * 4 + alcohol (g) * 6.93
+* Energy, Protein (kcal): protein(g) * 4
+* Energy, Fat (kcal): fat (g) * 9
+* Energy, Alcohol (kcal): alcohol (g) * 6.93
+* Digestible Carbohydrate (g): Total Carbohydrate (g) - Fiber (g)
+* Total Carbohydrate (g): Carbohydrate By Difference (g)

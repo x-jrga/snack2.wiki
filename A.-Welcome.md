@@ -1,1 +1,1 @@
-Welcome to Snack project. Bienvenidos al proyecto Snack. Enjoy!
+Welcome to Snack project. Bienvenidos al proyecto Snack. Enjoy! We are always looking for volunteers to help out with Snack. There is software development, end user testing, documentation, website development, social network communication and nutrition.

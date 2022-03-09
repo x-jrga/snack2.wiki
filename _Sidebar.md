@@ -1,3 +1,4 @@
+# Cloning and Building Project
 * [snack](https://github.com/xjrga/snack/wiki)
   * [snack](https://github.com/xjrga/snack/wiki)
     * [snack](https://github.com/xjrga/snack/wiki)
@@ -62,5 +63,3 @@
     * [snack](https://github.com/xjrga/snack/wiki)
     * [snack](https://github.com/xjrga/snack/wiki)
     * [snack](https://github.com/xjrga/snack/wiki)
-
-### Cloning and Building Project

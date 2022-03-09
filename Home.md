@@ -10,6 +10,6 @@ Snack is a **training program** designed to find lowest calorie food combination
 
 Snack's author original goal was to build an easy to use tool that would improve his diet, nutrition and health. In his case, Snack software enhanced his decision making and his diet, nutrition and health improved. It is meant to be used like a compass.
 
-This software is now available to the whole world (7.674 billion people) for **free**.
+This software is now available to the whole world (7.674 billion people or 7674 million people) for **free**.
 
 We wish to extend you a warm welcome. Enjoy!

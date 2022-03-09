@@ -3,6 +3,12 @@
 ![Nutrition Concept Map](https://raw.githubusercontent.com/xjrga/xjrga.github.io/master/snack/images/nutrition.png)
 
 ***
+### Nutrition Concept Map
+
+![Hiearchical Cluster Graph - Edible Oils and Other](https://pbs.twimg.com/media/FLq-u3wWYAUg7k_?format=png&name=large)
+
+***
+
 ### My Diet Criteria (A good diet should)
 
 * Allow you to have a good night's sleep

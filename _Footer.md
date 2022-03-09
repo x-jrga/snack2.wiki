@@ -1,1 +1,1 @@
-* [snack](https://xjrga.github.io/releases/)
+* [snack](https://github.com/xjrga/snack/wiki)

@@ -4,9 +4,9 @@
 2. cd snack
 3. mvn clean package
 4. cd target
-5. unzip snack-770-app.zip
-6. cd snack-770
-7. java -jar snack-770.jar
+5. unzip snack-780-app.zip
+6. cd snack-780
+7. java -jar snack-780.jar
 
 ***
 *If you want to build Snack, it needs looks-02 library which I have not been able to upload to maven repository for some strange reason but you can build it (looks-02) from github until problem is fixed*
@@ -16,7 +16,7 @@
 2. nano connection.properties and comment out jdbc.url (file) and remove comment mark on jdbc.url (localhost)
 3. cd ../data
 4. $ ./startDatabase.sh
-5. java -jar snack-770.jar
+5. java -jar snack-780.jar
 6. Use your favorite database software to connect to database server
 * driver -> org.hsqldb.jdbc.JDBCDriver (found in hsqldb.jar)
 * url -> jdbc:hsqldb:hsql://localhost/database

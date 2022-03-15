@@ -1,4 +1,4 @@
-Build 790 of Snack was released. I am excited about it. It is available at [software releases](https://xjrga.github.io/releases/). Users can now easily exchange information through a xml document that you can send through email or other! Let me know if you run into problems. Tweaked graphical user interface slightly, improved data document exchange import functionality and performance.
+Build 800 of Snack was released. I am excited about it. It is available at [software releases](https://xjrga.github.io/releases/). Users can now easily exchange information through a xml document that you can send through email or other! Let me know if you run into problems. Tweaked graphical user interface slightly, improved data document exchange import functionality and performance.
 
 * Snack project receives open source license for ej-technologies [java profiler](https://www.ej-technologies.com/products/jprofiler/overview.html) (March 14, 2022)
 

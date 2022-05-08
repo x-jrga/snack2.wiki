@@ -6,4 +6,4 @@ Snack is software for nutrition, a meal design tool and calculator used for unde
 
 This software is now available to the whole world (7.674 billion people or 7674 million people) for **free**.
 
-**The project's ultimate purpose is to improve quality of life, health, diet and nutrition.**
+The project's ultimate purpose is to improve quality of life, health, diet and nutrition.

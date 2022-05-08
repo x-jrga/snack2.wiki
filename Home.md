@@ -2,14 +2,6 @@
 
 ***
 
-#### Understand your food intake
-
-Snack is learning software for nutrition, a meal design tool and calculator that could facilitate achieving your health goals and objectives by first helping you understand your food intake and second by allowing you to create new food combinations that meet specific requirements.
-
-Snack is a **training program** designed to find **lowest calorie** food combination. It lets you experiment and get faster, better, less expensive results so you can rapidly learn. Its intended audience is anyone with interest in nutrition.
-
-Snack's author original goal was to build an easy to use tool that would improve his diet, nutrition and health. In his case, Snack software enhanced his decision making and his diet, nutrition and health improved. It is meant to be used like a compass.
+Snack is software for nutrition, a meal design tool and calculator used for understanding a person's food intake. It also allows a user to create new food combinations that meet specific dietary requirements. It is a software program designed to find lowest calorie food combination. It lets user easily experiment with different food combinations and specific dietary requirements. Its intended audience is anyone with interest in nutrition. 
 
 This software is now available to the whole world (7.674 billion people or 7674 million people) for **free**.
-
-We wish to extend you a warm welcome. Enjoy!

@@ -43,7 +43,7 @@ When continued over several years, high rates of glucose absorption and subseque
 HGI carbohydrate meals shortens sleep onset
 * Factors that Affect Glycemic Response to Foods
   * Amount of carbohydrate
-  * Composition of carbohydrate (content of sugars, resistant startch, etc)
+  * Composition of carbohydrate (content of sugars, resistant starch, etc)
   * Effects of cooking or processing
 
 

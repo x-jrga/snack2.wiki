@@ -32,8 +32,7 @@
   * Low (55 or less
 * It is more effective to consume HGI carbs for a few hours after exercise and then consume LGI meals for remainder of recovery period (especially important for athletes)
 Glycemic index is important to take into account when designing diets to deliver glucose rapidly to working muscle or to optimise fat metabolism
-* LGI carbohydrate results in a higher rate of fat oxidation because the insulin-suppressed mobilisation of fatty acids is not as great as after a HGI carbohydrate meal
-Athletes reported less hunger on LGI diet
+* LGI carbohydrate results in a higher rate of fat oxidation than after a HGI carbohydrate meal. Athletes also reported less hunger on LGI diet.
 * Most important factors for glycogen re-synthesis
   * Amount of carbohydrate ingested
   * Frequency of ingestion

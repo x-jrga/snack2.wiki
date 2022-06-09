@@ -2,6 +2,6 @@ Build 840 of Snack was released. I am excited about it. It is available at [soft
 
 * Snack project receives open source license for ej-technologies [java profiler](https://www.ej-technologies.com/products/jprofiler/overview.html) (March 14, 2022)
 
-Build 850 of Snack was released. Users can now easily compare two foods and search nutrients by category.
+Build 850 of Snack was released. Users can now easily compare two foods and search nutrients by category (June 08, 2022).
 
 

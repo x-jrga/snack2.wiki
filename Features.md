@@ -3,7 +3,7 @@ Features
 * Track any nutrient or compound that has an impact on health
 * Find food items that provide a specific nutrient
 * Keep a food journal and track progress
-* Compare two meals to see difference in nutritional value
+* Compare two foods or meals to see difference in nutritional value
 * Compare meals against Required Daily Allowance (RDA) values
 * Compare meals against Upper Limit (UL) values
 * Export data and create reports in spreadsheet

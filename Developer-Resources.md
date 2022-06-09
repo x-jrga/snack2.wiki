@@ -4,9 +4,9 @@
 2. cd snack
 3. mvn clean package
 4. cd target
-5. unzip snack-840-app.zip
-6. cd snack-840
-7. java -jar snack-840.jar
+5. unzip snack-850-app.zip
+6. cd snack-850
+7. java -jar snack-850.jar
 
 ***
 *If you want to build Snack, it needs looks-02 library which I have not been able to upload to maven repository for some strange reason but you can build it (looks-02) from github until problem is fixed*

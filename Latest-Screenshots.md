@@ -75,5 +75,5 @@ Values for rice and veggies are zero because database is missing glycemic index 
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack850/snack850_24.png)
 ***
 ### Glycemic Load Wizard
-![Snack Screenshot](https://xjrga.github.io/snack/images/snack850/snack850_25.png)
+![Snack Screenshot](https://xjrga.github.io/snack/images/snack850/snack850_27.png)
 ***

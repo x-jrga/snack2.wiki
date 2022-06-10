@@ -30,6 +30,7 @@
 ***
 ### Glycemic
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack850/snack850_10.png)
+Values for rice and veggies are zero because database is missing glycemic index values for these items.
 ***
 ### Food List
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack850/snack850_11.png)

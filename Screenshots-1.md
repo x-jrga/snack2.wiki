@@ -7,25 +7,25 @@
 ### Fats
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack850/snack850_03.png)
 ***
-### Latest 04
+### Carbohydrates
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack850/snack850_04.png)
 ***
-### Latest 05
+### Vitamins
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack850/snack850_05.png)
 ***
-### Latest 06
+### Minerals
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack850/snack850_06.png)
 ***
-### Latest 07
+### Electrolytes
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack850/snack850_07.png)
 ***
-### Latest 08
+### Water
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack850/snack850_08.png)
 ***
-### Latest 09
+### Cost
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack850/snack850_09.png)
 ***
-### Latest 10
+### Glycemic
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack850/snack850_10.png)
 ***
 ### Latest 11

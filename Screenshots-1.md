@@ -52,27 +52,24 @@
 ### Macronutrient Percentages
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack850/snack850_18.png)
 ***
-### Latest 19
+### About
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack850/snack850_19.png)
 ***
-### Latest 20
+### Food Item Update
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack850/snack850_20.png)
 ***
-### Latest 21
+### Vitamins and Minerals Wizard
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack850/snack850_21.png)
 ***
-### Latest 22
+### Protein Wizard
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack850/snack850_22.png)
 ***
-### Latest 23
+### Fats Wizard
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack850/snack850_23.png)
 ***
-### Latest 24
+### Carbohydrates Wizard
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack850/snack850_24.png)
 ***
-### Latest 25
-![Snack Screenshot](https://xjrga.github.io/snack/images/snack850/snack850_26.png)
-***
-### Latest 26
+### Glycemic Load Wizard
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack850/snack850_26.png)
 ***

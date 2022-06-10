@@ -1,10 +1,10 @@
-### Latest 01
+### Energy
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack850/snack850_01.png)
 ***
-### Latest 02
+### Protein
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack850/snack850_02.png)
 ***
-### Latest 03
+### Fats
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack850/snack850_03.png)
 ***
 ### Latest 04

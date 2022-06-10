@@ -28,28 +28,28 @@
 ### Glycemic
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack850/snack850_10.png)
 ***
-### Latest 11
+### Food List
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack850/snack850_11.png)
 ***
-### Latest 12
+### Food Comparison
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack850/snack850_12.png)
 ***
-### Latest 13
+### Mix List (Food Journal)
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack850/snack850_13.png)
 ***
-### Latest 14
+### Mix Comparison
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack850/snack850_14.png)
 ***
-### Latest 15
+### Mix Rda
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack850/snack850_15.png)
 ***
-### Latest 16
+### Nutrient Content Lookup
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack850/snack850_16.png)
 ***
-### Latest 17
+### Food Categories
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack850/snack850_17.png)
 ***
-### Latest 18
+### Macronutrient Percentages
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack850/snack850_18.png)
 ***
 ### Latest 19

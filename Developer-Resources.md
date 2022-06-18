@@ -9,21 +9,19 @@
 7. java -jar snack-850.jar
 
 ***
-*If you want to build Snack, it needs looks-02 library which I have not been able to upload to maven repository for some strange reason but you can build it (looks-02) from github until problem is fixed*
-***
 ### Looking At Data in Database While Snack is Running
 1. cd snack/resources
 2. nano connection.properties and comment out jdbc.url (file) and remove comment mark on jdbc.url (localhost)
 3. cd ../data
 4. $ ./startDatabase.sh
-5. java -jar snack-840.jar
+5. java -jar snack-850.jar
 6. Use your favorite database software to connect to database server
 * driver -> org.hsqldb.jdbc.JDBCDriver (found in hsqldb.jar)
 * url -> jdbc:hsqldb:hsql://localhost/database
 7. Shutdown Snack (On menu: Program -> Exit)
 ***
 ### Snack Screenshot: Food Journal Model Tab
-![Snack Screenshot](https://raw.githubusercontent.com/xjrga/xjrga.github.io/master/snack/images/snack650_foodjournal_model.png)
+![Snack Screenshot](https://xjrga.github.io/snack/images/snack850/snack850_26.png)
 * This is the linear programming model. 
 * If you are interested you can run this on [lpsolve](https://sourceforge.net/projects/lpsolve/) to double check results.
 ***

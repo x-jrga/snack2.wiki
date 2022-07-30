@@ -14,7 +14,7 @@ What 'Pin' action does is to convert solution to food constraints and deletes al
 ***
 ### Minimization Options
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack860/snack_860_minimization_options.png)
-User has to option to minimize **calories** or **cost**. If you want to minimize cost then make sure to update the food cost.
+User has to option to minimize **calories** or **cost**. If you want to minimize cost then make sure to update the cost for all foods part of your model.
 ***
 ### Add New Food Item
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack860/snack_860_add_new_food_item.png)

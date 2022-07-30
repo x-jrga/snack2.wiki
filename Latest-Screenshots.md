@@ -36,9 +36,11 @@ User has to option to minimize **calories** or **cost**. If you want to minimize
 ***
 ### Food Comparison
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack860/snack_860_food_comparison.png)
+User is comparing the vitamin content of two foods.
 ***
 ### Mix Comparison
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack860/snack_860_mix_comparison.png)
+User is comparing the saturated fat content of two mixes.
 ***
 ### Popup at 'Food List'
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack860/snack860_popup_at_food_list.png)

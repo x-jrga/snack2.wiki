@@ -7,7 +7,7 @@ To make older xml export files compatible with Snack 860 just add **nutrientid**
 ***
 ### Pin Action
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack860/snack860_popup_at_solve_mixes.png)
-What 'Pin' action does is to convert solution to food constraints and deletes all other.
+What 'Pin' action does is to convert solution to food constraints and deletes all other. It expresses model in simplest way and makes it immutable. For example, if I have a combination that I like and that I just want to add to without changing the quantities that I already have then I would pin the model and then add to it. 
 ***
 ### Popup at 'Results' rda
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack860/snack860_popup_at_solve_rda.png)

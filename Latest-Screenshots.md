@@ -42,6 +42,7 @@ User is comparing the vitamin content of two foods.
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack860/snack_860_mix_comparison.png)
 User is comparing the saturated fat content of two mixes.
 ***
-### Popup at 'Food List'
+### Check Coefficients Action
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack860/snack860_popup_at_food_list.png)
+If you are interested in knowing what the coefficients that the model uses are then you can look here.
 ***

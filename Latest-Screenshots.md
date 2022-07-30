@@ -45,5 +45,5 @@ User is comparing the saturated fat content of two mixes.
 ***
 ### Check Coefficients Action
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack860/snack860_popup_at_food_list.png)
-If you are interested in knowing what the coefficients that the model uses are then you can look here. It is the **nutrient** amount of the **serving size** divided by the **weight** of the **serving size**.
+If you are interested in knowing what the coefficients that the model uses are then you can look here. It is the **nutrient** or **calories** amount of the **serving size** divided by the **weight** of the **serving size**.
 ***

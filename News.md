@@ -4,5 +4,6 @@ Build 840 of Snack was released. I am excited about it. It is available at [soft
 
 Build 850 of Snack was released. Users can now easily compare two foods and search nutrients by category (June 08, 2022).
 Build 860 of Snack was released. (July 29, 2022).
+
 Build 861 of Snack to be released.
 

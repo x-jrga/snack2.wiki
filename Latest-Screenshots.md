@@ -4,7 +4,7 @@
 ### Popup at 'Solve' mixes
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack860/snack860_popup_at_solve_mixes.png)
 ***
-### Popup at 'Solve' rda
+### Popup at 'Results' rda
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack860/snack860_popup_at_solve_rda.png)
 ***
 ### Minimization Options

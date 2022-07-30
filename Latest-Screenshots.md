@@ -1,4 +1,4 @@
-### Schema v3
+### Xml export file from Schema v3
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack860/schema_v2_v3_diff.png)
 To make older xml export files compatible with Snack 860 just add **nutrientid** element to **mix** element.
 ***

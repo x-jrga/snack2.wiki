@@ -7,7 +7,7 @@ To make older xml export files compatible with Snack 860 just add **nutrientid**
 ***
 ### Pin Action
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack860/snack860_popup_at_solve_mixes.png)
-What 'Pin' action does is to convert solution to food constraints and delete all other.
+What 'Pin' action does is to convert solution to food constraints and deletes all other.
 ***
 ### Popup at 'Results' rda
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack860/snack860_popup_at_solve_rda.png)

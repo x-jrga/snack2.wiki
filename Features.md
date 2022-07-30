@@ -1,4 +1,5 @@
 Features
+* Minimize calories or cost
 * Quantify food intake
 * Track any nutrient or compound that has an impact on health
 * Find food items that provide a specific nutrient

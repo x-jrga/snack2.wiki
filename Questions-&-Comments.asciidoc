@@ -6,4 +6,4 @@
 
 ✓ What is the operational definition of a good diet in terms of nutrient quantities or food types according to health experts?
 
-✓ Food menu is limited and it is not culturally diverse. Author chose foods he uses. User can add any food.
+✓ Food menu is limited and it is not culturally diverse. Author chose foods he uses. User can add any food he/she wants.

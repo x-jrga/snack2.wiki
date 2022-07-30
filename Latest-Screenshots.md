@@ -18,6 +18,7 @@ User has to option to minimize **calories** or **cost**. If you want to minimize
 ***
 ### Add New Food Item
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack860/snack_860_add_new_food_item.png)
+There are calculation assistants that will help you fill in the food values.
 ***
 ### Settings
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack860/snack_860_settings.png)

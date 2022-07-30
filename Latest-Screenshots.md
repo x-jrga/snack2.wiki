@@ -1,3 +1,42 @@
+### Screenshot
+![Snack Screenshot](https://xjrga.github.io/snack/images/snack860/snack_860_screenshot.png)
+***
+### Popup at 'Solve' mixes
+![Snack Screenshot](https://xjrga.github.io/snack/images/snack860/snack860_popup_at_solve_mixes.png)
+***
+### Popup at 'Solve' rda
+![Snack Screenshot](https://xjrga.github.io/snack/images/snack860/snack860_popup_at_solve_rda.png)
+***
+### Minimization Options
+![Snack Screenshot](https://xjrga.github.io/snack/images/snack860/snack_860_minimization_options.png)
+***
+### Add New Food Item
+![Snack Screenshot](https://xjrga.github.io/snack/images/snack860/snack_860_add_new_food_item.png)
+***
+### Settings
+![Snack Screenshot](https://xjrga.github.io/snack/images/snack860/snack_860_settings.png)
+***
+### Tools
+![Snack Screenshot](https://xjrga.github.io/snack/images/snack860/snack_860_tools.png)
+***
+### Spreadsheet
+![Snack Screenshot](https://xjrga.github.io/snack/images/snack860/snack_860_data_spreadsheet.png)
+***
+### Import and Export
+![Snack Screenshot](https://xjrga.github.io/snack/images/snack860/snack_860_data_import_and_export.png)
+***
+### Help
+![Snack Screenshot](https://xjrga.github.io/snack/images/snack860/snack_860_help.png)
+***
+### Food Comparison
+![Snack Screenshot](https://xjrga.github.io/snack/images/snack860/snack_860_food_comparison.png)
+***
+### Mix Comparison
+![Snack Screenshot](https://xjrga.github.io/snack/images/snack860/snack_860_mix_comparison.png)
+***
+### Popup at 'Food List'
+![Snack Screenshot](https://xjrga.github.io/snack/images/snack860/snack860_popup_at_food_list.png)
+***
 ### Mix Constraints
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack850/snack850_26.png)
 ***

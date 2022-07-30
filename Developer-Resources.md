@@ -4,9 +4,9 @@
 2. cd snack
 3. mvn clean package
 4. cd target
-5. unzip snack-850-app.zip
-6. cd snack-850
-7. java -jar snack-850.jar
+5. unzip snack-861-app.zip
+6. cd snack-861
+7. java -jar snack-861.jar
 
 ***
 ### Looking At Data in Database While Snack is Running
@@ -21,7 +21,7 @@
 7. Shutdown Snack (On menu: Program -> Exit)
 ***
 ### Snack Screenshot: Food Journal Model Tab
-![Snack Screenshot](https://xjrga.github.io/snack/images/snack850/snack850_26.png)
+![Snack Screenshot](https://xjrga.github.io/snack/images/snack860/snack_860_screenshot.png)
 * This is the linear programming model. 
 * If you are interested you can run this on [lpsolve](https://sourceforge.net/projects/lpsolve/) to double check results.
 ***

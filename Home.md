@@ -8,4 +8,4 @@ This software is now available to the whole world (7.674 billion people or 7674 
 
 Welcome.
 
-The latest version is 861.
+The latest version is 870.

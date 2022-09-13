@@ -9,3 +9,5 @@
 ✓ Food menu is limited and it is not culturally diverse. Author chose foods he uses. User can add any food he/she wants.
 
 ✓ For Snack build 870, I added a new metric called 'Energy, fat and carbohydrate' which is the sum of the fat and digestible carbohydrate (net carbohydrate) calories. Fat and carbohydrate is what affects weight the most so I wanted to pay extra attention to that number and use it when creating mixes.
+
+I have no idea who is running this site -> https://www.onworks.net/software/app-snack-learning-software-for-nutrition[snack at onworks]

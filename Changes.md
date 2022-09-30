@@ -1,6 +1,10 @@
 ## Snack Changes
 Release History
---- Build --- Date --- Commment
+
+| Build      | Date |
+| ----------- | ----------- |
+| 890      | Sep 12, 2022       |
+
 * 890 - Sep 12, 2022
 * 880 - Aug 22, 2022
 * 870 - Aug 08, 2022

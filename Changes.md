@@ -4,12 +4,12 @@ Release History
 | Build | Date | Description
 | --- | ------------ | --- |
 | [Release 890](#a890) | Sep 12, 2022 | |
-| [Release 890](#a880) | Aug 22, 2022 | |
-| [Release 890](#a870) | Aug 08, 2022 | |
-| [Release 890](#a861) | July 30, 2022 | |
-| [Release 890](#a860) | July 29, 2022 | |
-| [Release 890](#a850) | June 08, 2022 | |
-| [Release 890](#a840) | ? | |
+| [Release 880](#a880) | Aug 22, 2022 | |
+| [Release 870](#a870) | Aug 08, 2022 | |
+| [Release 861](#a861) | July 30, 2022 | |
+| [Release 860](#a860) | July 29, 2022 | |
+| [Release 850](#a850) | June 08, 2022 | |
+| [Release 840](#a840) | ? | |
 ***
 <a id="a890">Release 890</a> - Sep 12, 2022
 

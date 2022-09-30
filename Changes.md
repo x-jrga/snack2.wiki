@@ -3,7 +3,7 @@ Release History
 
 | Build | Date | Description
 | --- | ------------ | --- |
-| 890 | Sep 12, 2022 | |
+| [Release 890](#a890) | Sep 12, 2022 | |
 | 890 | Sep 12, 2022 | |
 | 880 | Aug 22, 2022 | |
 | 870 | Aug 08, 2022 | |
@@ -12,7 +12,6 @@ Release History
 | 850 | June 08, 2022 | |
 | 840 | ? | |
 ***
-[Release 890](#a890)
 Release 890 - Sep 12, 2022
 
 ***

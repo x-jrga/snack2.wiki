@@ -12,8 +12,7 @@ Release History
 | 850 | June 08, 2022 | |
 | 840 | ? | |
 ***
-<a id="a890">Release 890</a>
-Release 890 - Sep 12, 2022
+<a id="a890">Release 890</a> - Sep 12, 2022
 
 ***
 Release 880 - Aug 22, 2022

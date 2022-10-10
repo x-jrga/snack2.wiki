@@ -13,7 +13,7 @@ Release History
 | [Release 840](#a840) | ? | |
 ***
 <a id="a900">Release 900</a> - Oct 09, 2022
-
+* Add "Undo Model Definition Changes" functionality
 ***
 <a id="a890">Release 890</a> - Sep 12, 2022
 

@@ -16,6 +16,6 @@
 
 * improve usability 
 * add more healthy food items to database
-* find nutrients worth tracking
+* find nutrients worth tracking (those that really have a proven effect on health outcomes)
 * find and fill missing nutrient values
 * find and eliminate bugs

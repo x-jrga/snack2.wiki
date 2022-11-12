@@ -13,7 +13,7 @@ Release History
 | [Release 850](#a850) | June 08, 2022 | |
 | [Release 840](#a840) | ? | |
 ***
-<a id="a1000">Release 900</a> - Oct 09, 2022
+<a id="a1000">Release 900</a> - Nov 12, 2022
 * Add "create meal plan" feature
 * Add "export meal plan" feature
 ***

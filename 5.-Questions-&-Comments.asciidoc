@@ -12,10 +12,7 @@
 
 ✓ Snack project has nothing to do with https://www.onworks.net/software/app-snack-learning-software-for-nutrition[snack at onworks] or https://en.everybodywiki.com/Snack:_Learning_Software_For_Nutrition[snack at everybodywiki]. I have no idea what those sites are but it looks like it is an older version of the Snack app. The latest Snack app is at https://xjrga.github.io[snack at github] which is the official site.
 
-✓ Things to do: 
+✓ Things to do:
 
-* improve usability 
-* add more healthy food items to database
-* find nutrients worth tracking (those that really have a proven effect on health outcomes)
-* find and fill missing nutrient values
-* find and fix bugs
+* Export and import meal plan to xml
+* Meal allocation rules

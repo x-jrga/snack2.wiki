@@ -3,6 +3,7 @@ Release History
 
 | Build | Date | Description
 | --- | ------------ | --- |
+| [Release 1001](#a1001) | Nov 14, 2022 | |
 | [Release 1000](#a1000) | Nov 12, 2022 | |
 | [Release 900](#a900) | Oct 09, 2022 | |
 | [Release 890](#a890) | Sep 12, 2022 | |
@@ -13,7 +14,10 @@ Release History
 | [Release 850](#a850) | June 08, 2022 | |
 | [Release 840](#a840) | ? | |
 ***
-<a id="a1000">Release 900</a> - Nov 12, 2022
+<a id="a1001">Release 1001</a> - Nov 14, 2022
+* Fix bug
+***
+<a id="a1000">Release 1000</a> - Nov 12, 2022
 * Add "create meal plan" feature
 * Add "export meal plan" feature
 ***

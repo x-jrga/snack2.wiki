@@ -16,5 +16,4 @@
 
 ✓ Things to do:
 
-* Export and import meal plan to xml
 * Meal allocation rules

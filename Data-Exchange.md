@@ -1,5 +1,5 @@
 ### Snack xml export file (schema v5)
-To make older xml export files compatible with Snack 1010 just add the ```<meal_list/>``` and ```<meal_food_allocation_list/>``` elements. Here is an example of the data exchange file.
+Here is Snack's data exchange schema for data exchange documents and an example data exchange document.
 * [Schema v5](https://xjrga.github.io/schemas/snack.xsd)
 * [Chicken, rice and veggies](https://xjrga.github.io/snack/examples/chicken_rice_and_veggies.xml)
 * [Chicken, rice and veggies (without meal plan)](https://xjrga.github.io/snack/examples/chicken_rice_and_veggies_no_meal_plan.xml)

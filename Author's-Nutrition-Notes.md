@@ -49,8 +49,8 @@ HGI carbohydrate meals shortens sleep onset.
 ### Snack Solution Testing Process That I Follow
 * Get a solution from Snack (food items and quantities)
 * Try it out for a day, week or month or longer. It is important to find out how your body reacts to the new food and that takes time.
-* If it works for you keep, if not, make adjustments, recalculate, get updated solution and try it again
-* Most of the time I eat the same things so I do not use Snack everyday. I use Snack to make sure I am within budget (calories) and to make sure I get the essential nutrients.
+* If it works for you keep, if not, make adjustments, recalculate, get updated solution and try it again. Change food items, change quantities or both.
+* Author uses Snack to make sure he is within budget (calories) and to make sure he get the essential nutrients. Most of the time author eats the same things. 
 
 ### The Way I Track Progress
 * Check body weight

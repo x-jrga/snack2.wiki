@@ -1,3 +1,4 @@
+***
 ✓ Health experts talk about eating a varied diet. How do we measure food variety? If there was a metric, Snack would be able to calculate a variety score for each mix and user would know if his/her food mix has enough variety.  
 
 ✓ What additional nutrients should Snack keep track of?
@@ -10,10 +11,5 @@
 
 ✓ For Snack build 870, I added a new metric called 'Energy, fat and carbohydrate' which is the sum of the fat and digestible carbohydrate (net carbohydrate) calories. Fat and carbohydrate is what affects weight the most so I wanted to pay extra attention to that number and use it when creating mixes.
 
-✓ Snack project has nothing to do with https://www.onworks.net/software/app-snack-learning-software-for-nutrition[snack at onworks] or https://en.everybodywiki.com/Snack:_Learning_Software_For_Nutrition[snack at everybodywiki]. I have no idea what those sites are but it looks like it is an older version of the Snack app. The latest Snack app is at https://xjrga.github.io[snack at github] which is the official site.
-
-✓ Meal plan feature was included in build 1000 and fixed in build 1001.
-
-✓ Things to do:
-
-* Meal allocation rules
+***
+✓ Snack project has nothing to do with https://www.onworks.net/software/app-snack-learning-software-for-nutrition[snack at onworks] or https://en.everybodywiki.com/Snack:_Learning_Software_For_Nutrition[snack at everybodywiki]. I have no idea what those sites are but it looks like it is an older version of the Snack app. The latest Snack app is at https://xjrga.github.io[snack at github] which is the *official* site.

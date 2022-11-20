@@ -45,23 +45,23 @@ HGI carbohydrate meals shortens sleep onset.
   * Amount of carbohydrate
   * Composition of carbohydrate (content of sugars, resistant starch, etc)
   * Effects of cooking or processing
-
-### Snack Solution Testing Process That I Follow
+***
+### Snack Solution Testing Process That Author Follows
 * Get a solution from Snack (food items and quantities)
 * Try it out for a day, week or month or longer. It is important to find out how your body reacts to the new food and that takes time.
 * If it works for you keep, if not, make adjustments, recalculate, get updated solution and try it again. Change food items, change quantities or both.
 * Author uses Snack to make sure he is within budget (calories) and to make sure he get the essential nutrients. Most of the time author eats the same things. 
-
-### The Way I Track Progress
+***
+### The Way Author Tracks Progress
 * Check body weight
-* Check body fat (I just do a quick check)
+* Check body fat (Author does a quick pinch check, tries his pants on, looks at the mirror and also checks his body fat percentage on the tanita weight scale. User decides what weight and body fat is appropriate for him or her. There is a body fat percentage range that is considered healthy by the medical doctors and nutrition experts.)
 * Pay attention to daily energy level
 * Pay attention to digestive system changes
 * Pay attention to mood changes
 * Pay attention to mental performance
 * Check vital signs (body temperature, pulse rate. respiration rate, blood pressure)
 * Have blood lab work done every few months to track changes
-
+***
 ### Suggestions
 * Follow Dietary Guidelines and Recommendations created by Health Organizations
 * Speak with your doctor before starting a new diet or exercise program

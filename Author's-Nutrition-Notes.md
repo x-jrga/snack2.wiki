@@ -23,7 +23,7 @@
 
 
 ***
-### Important points on HGI vs LGI
+### Important points on HGI vs LGI (from my nutrition books)
 
 * Glycemic index is a measure that reflects a carbohydrate's ability to raise blood glucose levels. It compares the effect of 50 grams of carbohydrate in different foods on our blood glucose against the effect of 50 grams of pure glucose. There is a blood glucose level peak at about 30 to 45 minutes and then it falls to baseline within two or three hours.
   * Glycemic Index Scale

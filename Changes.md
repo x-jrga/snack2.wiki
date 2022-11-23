@@ -3,6 +3,7 @@ Release History
 
 | Build | Date | Description
 | --- | ------------ | --- |
+| [Release 1040](#a1040) | Nov 23, 2022 | |
 | [Release 1030](#a1030) | Nov 22, 2022 | |
 | [Release 1020](#a1020) | Nov 19, 2022 | |
 | [Release 1010](#a1010) | Nov 16, 2022 | |
@@ -17,11 +18,14 @@ Release History
 | [Release 850](#a850) | June 08, 2022 | |
 | [Release 840](#a840) | ? | |
 ***
+<a id="a1040">Release 1040</a> - Nov 23, 2022
+* Add multiple meal food portion deletion
+***
 <a id="a1030">Release 1030</a> - Nov 22, 2022
 * Add results per meal view
 ***
 <a id="a1020">Release 1020</a> - Nov 19, 2022
-* Add multiple meal food allocations
+* Add multiple meal food portion addition
 ***
 <a id="a1010">Release 1010</a> - Nov 16, 2022
 * Update database schema "erd"

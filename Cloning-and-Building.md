@@ -9,5 +9,5 @@
 7. java -jar snack-1040.jar
 ***
 ### Building Project Using Maven
-![Building project using maven](https://user-images.githubusercontent.com/34943260/203400478-b27408f4-405c-4eb6-8aeb-114bfb5e50ad.png)
+![Building project using maven](https://user-images.githubusercontent.com/34943260/203648909-80b313f0-37ba-4ef9-9a72-9500e903c26f.png)
 ***

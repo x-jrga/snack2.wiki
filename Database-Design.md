@@ -1,6 +1,6 @@
 ### Entity Relational Diagram
 
-![Entity Relational Diagram](https://pbs.twimg.com/media/FhtBDPeWAAI4b4E?format=jpg&name=4096x4096)
+![Entity Relational Diagram](https://user-images.githubusercontent.com/34943260/204403795-fc283c74-8191-46b1-b817-df7ef599d363.png)
 
 * It shows relationships between database tables
 * Source code was generated with PotatoSql and diagram with graphviz

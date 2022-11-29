@@ -3,6 +3,7 @@ Release History
 
 | Build | Date | Description
 | --- | ------------ | --- |
+| [Release 1050](#a1050) | Nov 29, 2022 | |
 | [Release 1040](#a1040) | Nov 23, 2022 | |
 | [Release 1030](#a1030) | Nov 22, 2022 | |
 | [Release 1020](#a1020) | Nov 19, 2022 | |
@@ -17,6 +18,10 @@ Release History
 | [Release 860](#a860) | July 29, 2022 | |
 | [Release 850](#a850) | June 08, 2022 | |
 | [Release 840](#a840) | ? | |
+***
+<a id="a1050">Release 1050</a> - Nov 29, 2022
+* Modified graphical user interface
+* Simplified data exchange document
 ***
 <a id="a1040">Release 1040</a> - Nov 23, 2022
 * Add multiple meal food portion deletion

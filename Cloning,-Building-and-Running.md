@@ -1,4 +1,4 @@
-### Cloning and Building Project
+### Cloning, Building and Running Snack
 
 1. git clone https://github.com/xjrga/snack.git
 2. cd snack

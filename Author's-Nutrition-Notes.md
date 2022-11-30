@@ -1,6 +1,7 @@
 ## Suggestions
 * Follow Dietary Guidelines and Recommendations created by Health Organizations
 * Speak with your doctor before starting a new diet or exercise program
+* DASH and Mediterranean diet may help to lower blood pressure, prevent or reduce the risk of cardiovascular diseases, diabetes, kidney disease, gout, increase lifespan and promote healthy aging.
 ***
 ## Personal Notes
 ### Nutrition Concept Map

@@ -15,5 +15,6 @@ To make older xml export files compatible with Snack 861 just add **nutrientid**
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack860/schema_v2_v3_diff.png)
 
 ***
+[Data Exchange Process](https://github.com/xjrga/snack/issues/11)
 
 

@@ -6,11 +6,11 @@ This constraint is used to set a nutrient limit on your food mix.
 This constraint is used to set a limit on a food item in your food mix.
 
 ***
-### Nutrient Ratio
+### Nutrient Ratio Constraint
 This constraint is used to set a nutrient proportion limit on your food mix. It is used in conjunction with another constraint.
 
 ***
-### Food Nutrient Ratio
+### Food Nutrient Ratio Constraint
 This constraint is used to set food proportion limit on your food mix. It is used in conjunction with another constraint.
 
 ***

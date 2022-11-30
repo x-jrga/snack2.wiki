@@ -9,20 +9,6 @@
 
 ***
 
-### My Diet Criteria (A good diet should)
-
-* Allow you to have a good night's sleep
-* Allow you to have optimal mental performance
-* Allow you to have a pleasant experience when you go number two
-* Give you enough energy to carry out your chosen set of activities (mental and physical)
-* Provide all essential nutrients
-* Prevent excessive hunger
-* Keep you at optimal weight
-* Minimize risk of future disease
-* Provide eating pleasure and satisfaction
-
-
-***
 ### Important points on HGI vs LGI (from my nutrition books)
 
 * Glycemic index is a measure that reflects a carbohydrate's ability to raise blood glucose levels. It compares the effect of 50 grams of carbohydrate in different foods on our blood glucose against the effect of 50 grams of pure glucose. There is a blood glucose level peak at about 30 to 45 minutes and then it falls to baseline within two or three hours.

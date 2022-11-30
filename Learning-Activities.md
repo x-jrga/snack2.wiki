@@ -1,10 +1,10 @@
 ### Snack: Learning Software For Nutrition
 ***
 ### Activity #1
-Create one mix that provide 40 grams of dietary fiber. 
+Create one mix that provides 40 grams of dietary fiber. 
 
 ### Activity #2
-Create one mix that provide 2000 Kcals.
+Create one mix that provides 2000 Kcals.
 
 ### Activity #3
 Create one mix that provides 40 grams of dietary fiber and 50 grams of protein.

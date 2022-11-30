@@ -10,7 +10,7 @@ Create three mixes that provide 2000 Kcals.
 Create three mixes that provide 40 grams of dietary fiber and 50 grams of protein.
 
 ### Activity #4
-Add three of your favorite foods to Snack's Food List.
+Add one of your favorite foods to Snack's Food List.
 
 ### Activity #5
 Calculate what your sodium and saturated fat intake is.

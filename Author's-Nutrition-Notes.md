@@ -1,5 +1,9 @@
+## Suggestions
+* Follow Dietary Guidelines and Recommendations created by Health Organizations
+* Speak with your doctor before starting a new diet or exercise program
+***
+## Personal Notes
 ### Nutrition Concept Map
-
 ![Nutrition Concept Map](https://raw.githubusercontent.com/xjrga/xjrga.github.io/master/snack/images/nutrition.png)
 
 ***
@@ -48,9 +52,6 @@ HGI carbohydrate meals shortens sleep onset.
 * Check vital signs (body temperature, pulse rate. respiration rate, blood pressure)
 * Have blood lab work done every few months to track changes
 ***
-### Suggestions
-* Follow Dietary Guidelines and Recommendations created by Health Organizations
-* Speak with your doctor before starting a new diet or exercise program
 
 
 

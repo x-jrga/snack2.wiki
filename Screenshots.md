@@ -31,7 +31,7 @@ Editor, macronutrients...
 User can update the glycemic index of a food item. If snack knows the glycemic index of the food items in the mix then it can calculate the meal glycemic load and meal glycemic index. Only foods that contain carbohydrates have a GI. This value would be specially useful to someone trying to manage their diabetes.
 ***
 ### Pin Action
-![Snack Screenshot](https://xjrga.github.io/snack/images/snack860/snack860_popup_at_solve_mixes.png)
+![Snack Screenshot](https://user-images.githubusercontent.com/34943260/204945804-ce8f5709-df8b-4132-ae4b-51c73152d9c6.png)
 What '**Pin**' action does is delete all constraints and then create new food constraints using solution quantities. For example, if user has a combination that he likes and that he just want to add to without changing the current food quantities then he would pin the model and then add to it. 
 ***
 ### Popup at 'Results' rda

@@ -39,7 +39,7 @@ What '**Pin**' action does is delete all constraints and then create new food co
 For example, if user looks at the rda results and sees that a food mix falls below rda in a specific nutrient then he may choose to **'Find nutrient containing foods'** and receive a list of food products ordered by amount of nutrient in it, pick an item, add new item to the model, get a new solution and look to see if difference is reduced. User can also look at the vitamins, minerals and electrolytes each of the food items contributes.
 ***
 ### Minimization Options
-![Snack Screenshot](https://xjrga.github.io/snack/images/snack860/snack_860_minimization_options.png)
+![Snack Screenshot](https://user-images.githubusercontent.com/34943260/204947358-af46cb52-f8ad-439e-903a-e002d6822339.png)
 User has the option to minimize **calories** or **cost**. If user wants to minimize **cost** then he would make sure to update **cost** on all participating food items.
 ***
 ### Add or Update Food Item

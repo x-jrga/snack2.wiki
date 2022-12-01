@@ -27,6 +27,6 @@ I usually specify only a few constraints
 * Sometimes it may be necessary to flip the inequality on a constraint depending on how the model is setup
 ***
 ### More usage tips
-Create a few meal plans that meet your calorie budget and rda requirements (as best as possible) and use them as menu alternatives to add variety to your nutrition lifestyle. This will help to avoid eating boredom and satisfy your cravings. Take advantage of multivitamin/mineral supplements to fill the holes in your diet. In this way, you can rest assured that any plan you choose will meet your needs and take you a step closer to your health goals. Switch menus at will.
+Create a few meal plans that meet your calorie budget and rda requirements (as best as possible) and use them as menu alternatives to add variety to your nutrition lifestyle. This will help to avoid eating boredom and satisfy your cravings. Take advantage of multivitamin/mineral supplements to fill the holes in your diet. In this way, you can rest assured that any plan you choose will meet your needs and take you a step closer to your health goals. Switch food menus at will.
 ***
 

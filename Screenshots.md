@@ -35,7 +35,7 @@ User can update the glycemic index of a food item. If snack knows the glycemic i
 What '**Pin**' action does is delete all constraints and then create new food constraints using solution quantities. For example, if user has a combination that he likes and that he just want to add to without changing the current food quantities then he would pin the model and then add to it. 
 ***
 ### Popup at 'Results' rda
-![Snack Screenshot](https://xjrga.github.io/snack/images/snack860/snack860_popup_at_solve_rda.png)
+![Snack Screenshot](https://user-images.githubusercontent.com/34943260/204946734-42c6df3d-2801-492d-8f10-2b301de268ed.png)
 For example, if user looks at the rda results and sees that a food mix falls below rda in a specific nutrient then he may choose to **'Find nutrient containing foods'** and receive a list of food products ordered by amount of nutrient in it, pick an item, add new item to the model, get a new solution and look to see if difference is reduced. User can also look at the vitamins, minerals and electrolytes each of the food items contributes.
 ***
 ### Minimization Options

@@ -15,7 +15,7 @@ This constraint is used to set food proportion limit on your food mix. It is use
 
 ***
 ### Food Nutrient Percent Constraint
-This constraint is used to specify a limit on a food item in your food mix using a percentage. It is used in conjunction with another constraint.
+This constraint is used to limit a food item in your food mix using a percentage. It is used in conjunction with another constraint.
 
 ***
 ### Unfeasible Solution

@@ -4,7 +4,7 @@
 * [Empty xml doc](https://xjrga.github.io/snack/examples/snack_data_exchange_doc.xml)
 ***
 ### Data Exchange Process
-[The Snack Nutrition Software Data Exchange Process at Project Issues](https://github.com/xjrga/snack/issues/11)
+[The Snack Nutrition Software Data Exchange Process](https://github.com/xjrga/snack/issues/11)
 ***
 
 

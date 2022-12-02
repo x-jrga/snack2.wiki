@@ -32,7 +32,7 @@ User can update the glycemic index of a food item. If snack knows the glycemic i
 ***
 ### Pin Action
 ![Snack Screenshot](https://user-images.githubusercontent.com/34943260/204946291-942e1277-4ba6-4351-9209-744a6f15b0aa.png)
-What '**Pin**' action does is delete all constraints and then create new food constraints using solution quantities. For example, if user has a combination that he likes and that he just want to add to without changing the current food quantities then he would pin the model and then add to it. 
+What '**Pin**' action does is delete all constraints and then create new food nutrient constraints using solution quantities. For example, if user has a combination that he likes and that he just want to add to without changing the current food quantities then he would pin the model and then add to it. 
 ***
 ### Popup at 'Results' rda
 ![Snack Screenshot](https://user-images.githubusercontent.com/34943260/204946734-42c6df3d-2801-492d-8f10-2b301de268ed.png)

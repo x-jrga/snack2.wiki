@@ -7,11 +7,11 @@ This constraint is used to limit a food item in your food mix.
 
 ***
 ### Nutrient Ratio Constraint
-This constraint is used to set a nutrient proportion limit on your food mix. It is used in conjunction with another constraint.
+This constraint is used to specify a nutrient proportion in your food mix. It is used in conjunction with another constraint.
 
 ***
 ### Food Nutrient Ratio Constraint
-This constraint is used to set food proportion limit on your food mix. It is used in conjunction with another constraint.
+This constraint is used to specify a food proportion in your food mix. It is used in conjunction with another constraint.
 
 ***
 ### Food Nutrient Percent Constraint

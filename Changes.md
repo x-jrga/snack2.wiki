@@ -3,6 +3,7 @@ Release History
 
 | Build | Date | Description
 | --- | ------------ | --- |
+| [Release 1070](#a1070) | Dec 05, 2022 | |
 | [Release 1060](#a1060) | Dec 03, 2022 | |
 | [Release 1050](#a1050) | Nov 29, 2022 | |
 | [Release 1040](#a1040) | Nov 23, 2022 | |
@@ -19,6 +20,9 @@ Release History
 | [Release 860](#a860) | July 29, 2022 | |
 | [Release 850](#a850) | June 08, 2022 | |
 | [Release 840](#a840) | ? | |
+***
+<a id="a1070">Release 1070</a> - Dec 05, 2022
+* Fix rda check right click popup
 ***
 <a id="a1060">Release 1060</a> - Dec 03, 2022
 * Improve constraint creation process

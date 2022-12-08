@@ -3,6 +3,7 @@ Build History
 
 | Build | Date | Description
 | --- | ------------ | --- |
+| [Build 1090](#a1090) | Dec 08, 2022 | |
 | [Build 1080](#a1080) | Dec 07, 2022 | |
 | [Build 1070](#a1070) | Dec 05, 2022 | |
 | [Build 1060](#a1060) | Dec 03, 2022 | |
@@ -22,8 +23,14 @@ Build History
 | [Build 850](#a850) | June 08, 2022 | |
 | [Build 840](#a840) | ? | |
 ***
+<a id="a1090">Build 1090</a> - Dec 08, 2022
+* Fix referential integrity bug
+* Fix gui bloopers
+* Add constraint count display
+***
 <a id="a1080">Build 1080</a> - Dec 07, 2022
 * Add filechooser to data document export process
+* Fix gui bloopers
 ***
 <a id="a1070">Build 1070</a> - Dec 05, 2022
 * Fix rda check right click popup

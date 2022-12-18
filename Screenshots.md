@@ -78,4 +78,5 @@ There are calculation assistants that will help you fill in the food values.
 ***
 ### Snack food categories
 ![53_Snack_food_categories](https://user-images.githubusercontent.com/34943260/208314472-23b2f226-22f4-4943-952d-31cfa6d91181.png)
+Create special food categories to easily find your food items.
 ***

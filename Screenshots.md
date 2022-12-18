@@ -36,6 +36,7 @@
 ***
 ### Snack glycemic
 ![11_Snack_glycemic](https://user-images.githubusercontent.com/34943260/208314454-c9b7138d-b2de-459f-b82f-e77f39696b06.png)
+User can update the glycemic index of a food item. If snack knows the glycemic index of the food items in the mix then it can calculate the meal glycemic load and meal glycemic index. Only foods that contain carbohydrates have a GI. This value would be specially useful to someone trying to manage their diabetes.
 ***
 ### Snack rda
 ![12_Snack_rda](https://user-images.githubusercontent.com/34943260/208314456-7e13c35f-8991-422b-9466-21f067985fc3.png)

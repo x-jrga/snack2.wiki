@@ -1,1 +1,1 @@
-[Screenshots](https://github.com/xjrga/snack/issues/12)
+[Here](https://github.com/xjrga/snack/issues/12)

@@ -62,6 +62,7 @@ This is meal plan portion area where user can create a meal plan schedule. User 
 ***
 ### Snack add new food item
 ![41_Snack_add_new_food_item](https://user-images.githubusercontent.com/34943260/208314467-6f47a4d8-9f88-4d59-bd4a-d96dc866aedc.png)
+There are calculation assistants that will help you fill in the food values.
 ***
 ### Snack update glycemic index
 ![42_Snack_update_glycemic_index](https://user-images.githubusercontent.com/34943260/208314468-855edc6e-ff17-41e8-a029-7038f4053db1.png)

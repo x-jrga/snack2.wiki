@@ -48,6 +48,7 @@
 ***
 ### Snack meals portion
 ![30_meals_portion](https://user-images.githubusercontent.com/34943260/208314461-1487d72c-33c8-41b0-aca9-d3df5fa802c5.png)
+This is meal plan portion area where user can create a meal plan schedule. User can add and delete multiple meal food portions at a time. Percentage apportioned is percentage specified divided by number of meals. Snack will not prevent your from apportioning more than there is.
 ***
 ### Snack meals energy
 ![31_meals_energy](https://user-images.githubusercontent.com/34943260/208314462-30423e96-ead5-44b8-836f-950093cf30c6.png)

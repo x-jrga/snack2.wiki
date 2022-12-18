@@ -14,9 +14,9 @@ This is the journal meal "energy area". It shows the calories per meal.
 This is the journal meal "nutrient area". It shows the grams of nutrient per meal.
 ***
 ### Main Screen
-![Snack Screenshot](https://user-images.githubusercontent.com/34943260/206545896-c262af08-0432-43bf-aaf8-8aefe15f71ef.png)
-* **Control-t** maximizes upper panel. 
-* **Control-b** maximizes bottom panel. 
+![Snack Screenshot](https://user-images.githubusercontent.com/34943260/208310106-5f320efe-d935-4af2-8c1a-4834c0c0ac9a.png)
+* **Control-h** maximizes upper panel. 
+* **Control-l** maximizes bottom panel. 
 * **Control-m** sets upper and bottom panel in normal position.
 * Pressing **Delete** on 'Value' list clears it
 * **Solve** model often to see latest results.

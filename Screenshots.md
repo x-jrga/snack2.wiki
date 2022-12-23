@@ -45,7 +45,7 @@ User can update the glycemic index of a food item. If snack knows the glycemic i
 ![13_Snack_model](https://user-images.githubusercontent.com/34943260/208314457-76cdccc1-308d-4022-abaf-a23100b5bfd9.png)
 ***
 ### Snack nutrient constraint
-![20_constraint_nutrient](https://user-images.githubusercontent.com/34943260/208314458-cd338e36-c7b7-4ff7-9187-79c620e3136a.png)
+![snack_nutrient_constraint](https://user-images.githubusercontent.com/34943260/209364330-dac1a304-356e-4dcc-938f-3e2a712e0bed.png)
 ***
 ### Snack meals portion
 ![30_meals_portion](https://user-images.githubusercontent.com/34943260/208314461-1487d72c-33c8-41b0-aca9-d3df5fa802c5.png)

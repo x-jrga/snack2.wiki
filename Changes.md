@@ -3,6 +3,7 @@ Build History
 
 | Build | Date | Description
 | --- | ------------ | --- |
+| [Build 1200](#a1200) | Dec 23, 2022 | |
 | [Build 1100](#a1100) | Dec 18, 2022 | |
 | [Build 1090](#a1090) | Dec 08, 2022 | |
 | [Build 1080](#a1080) | Dec 07, 2022 | |
@@ -23,6 +24,11 @@ Build History
 | [Build 860](#a860) | July 29, 2022 | |
 | [Build 850](#a850) | June 08, 2022 | |
 | [Build 840](#a840) | ? | |
+***
+<a id="a1100">Build 1200</a> - Dec 23, 2022
+* Add "Assign portion to meal" action
+* Fix "pin mix" action
+* Fix gui bloopers
 ***
 <a id="a1100">Build 1100</a> - Dec 18, 2022
 * Redesign gui

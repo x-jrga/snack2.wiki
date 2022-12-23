@@ -80,3 +80,7 @@ There are calculation assistants that will help you fill in the food values.
 ![53_Snack_food_categories](https://user-images.githubusercontent.com/34943260/208314472-23b2f226-22f4-4943-952d-31cfa6d91181.png)
 Create special food categories to easily find your food items.
 ***
+### Snack meals portion - "Assign portion to meal" action
+![snack_assign_portion_to_meal](https://user-images.githubusercontent.com/34943260/209363929-9caef06e-e526-4986-9222-3b7866a4b759.png)
+User can assign portion(s) to a different meal.
+***

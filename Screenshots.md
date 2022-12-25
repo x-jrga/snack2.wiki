@@ -86,5 +86,5 @@ User can assign portion(s) to a different meal by right clicking on selected row
 ***
 ### Snack rda - "Find nutrient containing foods" action
 ![find_nutrient_containing_foods](https://user-images.githubusercontent.com/34943260/209454517-b0ca5ae4-f946-4837-a7ba-d777b00e1629.png)
-User can do a nutrient lookup of any nutrient by right clicking on selected row. Snack will then make a list of food items that provide that nutrient in calorie content ascending order in the nutrient lookup view.
+User can do a nutrient lookup of any nutrient by right clicking on selected row. Snack will then make a list of food items in calorie content ascending order in the nutrient lookup view.
 ***

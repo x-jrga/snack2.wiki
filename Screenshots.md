@@ -82,5 +82,9 @@ Create special food categories to easily find your food items.
 ***
 ### Snack meals portion - "Assign portion to meal" action
 ![snack_assign_portion_to_meal](https://user-images.githubusercontent.com/34943260/209363929-9caef06e-e526-4986-9222-3b7866a4b759.png)
-User can assign portion(s) to a different meal.
+User can assign portion(s) to a different meal by right clicking on selected row(s).
+***
+### Snack rda - "Find nutrient containing foods" action
+![find_nutrient_containing_foods](https://user-images.githubusercontent.com/34943260/209454517-b0ca5ae4-f946-4837-a7ba-d777b00e1629.png)
+User can do a nutrient lookup of any nutrient by right clicking on selected row. Snack will then make a list of food items that provide that nutrient in calorie content ascending order in the nutrient lookup view.
 ***

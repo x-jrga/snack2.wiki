@@ -27,9 +27,8 @@ Build History
 | [Build 840](#a840) | ? | |
 ***
 <a id="a1210">Build 1210</a> - Jan 05, 2023
-* Add "Assign portion to meal" action
-* Fix "pin mix" action
-* Fix gui bloopers
+* Fix disable menu item when empty mix combo box
+* Fix automatic select mix when creating mix
 ***
 <a id="a1200">Build 1200</a> - Dec 23, 2022
 * Add "Assign portion to meal" action

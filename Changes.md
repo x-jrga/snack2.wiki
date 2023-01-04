@@ -3,6 +3,7 @@ Build History
 
 | Build | Date | Description
 | --- | ------------ | --- |
+| [Build 1210](#a1210) | Jan 04, 2023 | |
 | [Build 1200](#a1200) | Dec 23, 2022 | |
 | [Build 1100](#a1100) | Dec 18, 2022 | |
 | [Build 1090](#a1090) | Dec 08, 2022 | |

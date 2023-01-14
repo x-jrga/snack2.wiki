@@ -3,7 +3,8 @@ Build History
 
 | Build | Date | Description
 | --- | ------------ | --- |
-| [Build 1210](#a1210) | Jan 04, 2023 | |
+| [Build 1220](#a1220) | Jan 14, 2023 | |
+| [Build 1210](#a1210) | Jan 05, 2023 | |
 | [Build 1200](#a1200) | Dec 23, 2022 | |
 | [Build 1100](#a1100) | Dec 18, 2022 | |
 | [Build 1090](#a1090) | Dec 08, 2022 | |
@@ -25,6 +26,10 @@ Build History
 | [Build 860](#a860) | July 29, 2022 | |
 | [Build 850](#a850) | June 08, 2022 | |
 | [Build 840](#a840) | ? | |
+***
+<a id="a1220">Build 1220</a> - Jan 14, 2023
+* Fix round up on meal plan
+* Add log display area
 ***
 <a id="a1210">Build 1210</a> - Jan 05, 2023
 * Fix disable menu item when empty mix combo box

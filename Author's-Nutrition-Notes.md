@@ -31,7 +31,7 @@ Glycemic index is important to take into account when designing diets to deliver
 * The amount of carbohydrate in meals has much greater influence on glycemia than source or type of carbohydrate
 When continued over several years, high rates of glucose absorption and the subsequent challenge to the pancreas to secrete insulin maybe the primary determinants of insulin resistance and eventual pancreatic failure that contribute strongly to etiology of diabetes and cardiovascular disease.
 * There is an active promotion of carbohydrate foods with a low glycemic index in the nutritional management of diabetes.
-HGI carbohydrate meals shortens sleep onset.
+* HGI carbohydrate meals shortens sleep onset.
 * Factors that Affect Glycemic Response to Foods
   * Amount of carbohydrate
   * Composition of carbohydrate (content of sugars, resistant starch, etc)

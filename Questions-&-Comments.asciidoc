@@ -1,12 +1,14 @@
 ***
-✓ Health experts talk about eating a varied diet. How do we measure food variety? If there was a metric, Snack would be able to calculate a variety score for each mix and user would know if his/her food mix has enough variety.  
-
-✓ What additional nutrients should Snack keep track of?
-
-✓ What would be a useful feature?
-
-✓ What is the operational definition of a good diet in terms of nutrient quantities or food types according to health experts?
+### General Comments
 
 ✓ Food menu is limited and it is not culturally diverse. Author chose foods he uses. User can add any food he/she wants.
 
 ✓ All comments are welcome.
+
+***
+### Health Risks from Excessive Vitamin A
+https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/#h8[https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/#h8]
+
+"The percentage of retinol or retinyl ester in the supplement should be used to determine whether an individual’s vitamin A intake exceeds the UL."
+
+***

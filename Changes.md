@@ -28,7 +28,7 @@ Build History
 | [Build 850](#a850) | June 08, 2022 | |
 | [Build 840](#a840) | ? | |
 ***
-<a id="a1220">Build 1230</a> - Feb 26, 2023
+<a id="a1230">Build 1230</a> - Feb 26, 2023
 * Fix add food to category bug
 * Fix mix import logic
 * Fix meal portion reload on mix food delete

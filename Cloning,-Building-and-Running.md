@@ -4,10 +4,10 @@
 2. cd snack
 3. mvn clean package
 4. cd target
-5. unzip snack-1230-app.zip
-6. cd snack-1230
-7. java -jar snack-1230.jar
+5. unzip snack-1240-app.zip
+6. cd snack-1240
+7. java -jar snack-1240.jar
 ***
 ### Building Project Using Maven
-![build_1230](https://user-images.githubusercontent.com/34943260/221446258-80237690-3172-485a-96fc-25c3fe368c0d.png)
+![build_1240](https://user-images.githubusercontent.com/34943260/228713229-c09b4832-e62c-4f12-b73c-3bed4059c5b6.png)
 ***

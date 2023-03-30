@@ -3,6 +3,7 @@ Build History
 
 | Build | Date | Description
 | --- | ------------ | --- |
+| [Build 1240](#a1240) | Mar 29, 2023 | |
 | [Build 1230](#a1230) | Feb 26, 2023 | |
 | [Build 1220](#a1220) | Jan 14, 2023 | |
 | [Build 1210](#a1210) | Jan 05, 2023 | |
@@ -27,6 +28,9 @@ Build History
 | [Build 860](#a860) | July 29, 2022 | |
 | [Build 850](#a850) | June 08, 2022 | |
 | [Build 840](#a840) | ? | |
+***
+<a id="a1240">Build 1240</a> - Mar 29, 2023
+* Fix meal portion reload on solve
 ***
 <a id="a1230">Build 1230</a> - Feb 26, 2023
 * Fix add food to category bug

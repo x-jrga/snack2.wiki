@@ -7,7 +7,7 @@ User creates a simple diet mix using nutrient constraints.
 When mix is pinned, all constraints are converted to food nutrient constraints.
 ***
 ### 10% Low-Fat Diet Mix Creation Example Using Nutrient Constraints and Nutrient Ratio Constraints
-![Snack Screenshot](https://xjrga.github.io/snack/images/snack870video/create_new_mix_02.gif)
+![create_mix_02](https://user-images.githubusercontent.com/34943260/230656997-73720353-b160-4fca-b16f-43747c10d289.gif)
 User creates a simple diet mix using nutrient and nutrient ratio constraints.
 ***
 ### Comments

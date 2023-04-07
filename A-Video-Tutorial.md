@@ -2,7 +2,7 @@
 ![create_mix_00](https://user-images.githubusercontent.com/34943260/230655209-d6590a50-571b-43f4-8e89-7c1ac2fc9ecb.gif)
 User creates a simple diet mix using nutrient constraints.
 ***
-### Pinning The Mix
+### Pinning The Diet Mix
 ![create_mix_01](https://user-images.githubusercontent.com/34943260/230655708-73af3d66-b213-4947-9df0-9b352c796000.gif)
 When mix is pinned, all constraints are converted to food nutrient constraints.
 ***

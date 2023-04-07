@@ -1,3 +1,5 @@
+## Graphical user interface is slightly different now but use cases are the same.
+
 ### Diet Mix Creation Example Using Nutrient Constraints
 ![Snack Screenshot](https://xjrga.github.io/snack/images/snack870video/create_new_mix_00.gif)
 User creates a simple diet mix using nutrient constraints.

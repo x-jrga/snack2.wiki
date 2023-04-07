@@ -12,4 +12,5 @@ User creates a simple diet mix using nutrient and nutrient ratio constraints.
 ***
 ### Comments
 * User can create diet mixes using different type of constraints
+* Video created with peek software
 ***

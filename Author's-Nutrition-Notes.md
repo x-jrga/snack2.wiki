@@ -4,9 +4,29 @@
 * DASH and Mediterranean diet may help to lower blood pressure, prevent or reduce the risk of cardiovascular diseases, diabetes, kidney disease, gout, increase lifespan and promote healthy aging.
 ***
 ## Personal Notes
-### Nutrition Concept Map
-![Nutrition Concept Map](https://raw.githubusercontent.com/xjrga/xjrga.github.io/master/snack/images/nutrition.png)
-
+### The Calorie Budget (Energy intake)
+* A good starting ball park figure for the energy intake is the number obtained from one of the basal metabolic rate equations. Individual can then increase it or decrease according to how it feels and the results obtained over a few days or weeks.
+* There is a calorie intake **sweet spot** where it individual feels comfortable and where it also allows him to slim down that is found through trial and error
+* It is a lifelong journey. It is something that you need to do everyday of your life so setting a good pace is critical so that you do not burn out. Go as fast as you can tolerate. You do not have to go at the same pace always. When you are in the mood accelerate, if not take it slow but keep moving forward.
+* If trying to slim down, deficit should be small
+* The smaller the deficit, the longer it will take but a large deficit will make you weak, ravenous, will impair your workouts and may cause sleeping problems
+* Health is goal. Slimming down even a little will accrue health benefits
+***
+### Snack Solution Testing Process That Author Follows
+* Get a solution from Snack (food items and quantities)
+* Try it out for a day, week or month or longer. It is important to find out how your body reacts to the new food and that takes time.
+* If it works for you keep, if not, make adjustments, recalculate, get updated solution and try it again. Change food items, change quantities or both.
+* Author uses Snack to make sure he is within budget (calories) and to make sure he get the essential nutrients. Most of the time author eats the same things. 
+***
+### The Way Author Tracks Progress
+* Check body weight
+* Check body fat (Author does a quick pinch check, tries his pants on, looks at the mirror and also checks his body fat percentage on the tanita weight scale. User decides what weight and body fat is appropriate for him or her. There is a body fat percentage range that is considered healthy by the medical doctors and nutrition experts.)
+* Pay attention to daily energy level
+* Pay attention to digestive system changes
+* Pay attention to mood changes
+* Pay attention to mental performance
+* Check vital signs (body temperature, pulse rate. respiration rate, blood pressure)
+* Have blood lab work done every few months to track changes
 ***
 ### Hierarchical Cluster Graph - Edible Oils and Other
 
@@ -37,29 +57,9 @@ When continued over several years, high rates of glucose absorption and the subs
   * Composition of carbohydrate (content of sugars, resistant starch, etc)
   * Effects of cooking or processing
 ***
-### Snack Solution Testing Process That Author Follows
-* Get a solution from Snack (food items and quantities)
-* Try it out for a day, week or month or longer. It is important to find out how your body reacts to the new food and that takes time.
-* If it works for you keep, if not, make adjustments, recalculate, get updated solution and try it again. Change food items, change quantities or both.
-* Author uses Snack to make sure he is within budget (calories) and to make sure he get the essential nutrients. Most of the time author eats the same things. 
-***
-### The Way Author Tracks Progress
-* Check body weight
-* Check body fat (Author does a quick pinch check, tries his pants on, looks at the mirror and also checks his body fat percentage on the tanita weight scale. User decides what weight and body fat is appropriate for him or her. There is a body fat percentage range that is considered healthy by the medical doctors and nutrition experts.)
-* Pay attention to daily energy level
-* Pay attention to digestive system changes
-* Pay attention to mood changes
-* Pay attention to mental performance
-* Check vital signs (body temperature, pulse rate. respiration rate, blood pressure)
-* Have blood lab work done every few months to track changes
-***
-### The Calorie Budget (Energy intake)
-* A good starting ball park figure for the energy intake is the number obtained from one of the basal metabolic rate equations. Individual can then increase it or decrease according to how it feels and the results obtained over a few days or weeks.
-* There is a calorie intake **sweet spot** where it individual feels comfortable and where it also allows him to slim down that is found through trial and error
-* It is a lifelong journey. It is something that you need to do everyday of your life so setting a good pace is critical so that you do not burn out. Go as fast as you can tolerate. You do not have to go at the same pace always. When you are in the mood accelerate, if not take it slow but keep moving forward.
-* If trying to slim down, deficit should be small
-* The smaller the deficit, the longer it will take but a large deficit will make you weak, ravenous, will impair your workouts and may cause sleeping problems
-* Health is goal. Slimming down even a little will accrue health benefits
+### Nutrition Concept Map
+![Nutrition Concept Map](https://raw.githubusercontent.com/xjrga/xjrga.github.io/master/snack/images/nutrition.png)
+
 
 
 

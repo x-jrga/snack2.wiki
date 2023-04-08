@@ -12,6 +12,7 @@
 * The smaller the deficit, the longer it will take but a large deficit will make you weak, ravenous, will impair your workouts and may cause sleeping problems
 * Health is goal. Slimming down even a little will accrue health benefits
 * There may be a point in time where a deficit is no longer needed
+* Negative emotions and hypoglycemia will wreck you calorie budget
 ***
 ### Snack Solution Testing Process That Author Follows
 * Get a solution from Snack (food items and quantities)

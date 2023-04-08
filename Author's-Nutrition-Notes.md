@@ -53,6 +53,14 @@ When continued over several years, high rates of glucose absorption and the subs
 * Check vital signs (body temperature, pulse rate. respiration rate, blood pressure)
 * Have blood lab work done every few months to track changes
 ***
+### The Calorie Budget (Energy intake)
+* A good starting ball park figure for the energy intake is the number obtained from one of the basal metabolic rate equations. Individual can then increase it or decrease according to how it feels and the results obtained over a few days or weeks.
+* There is a calorie intake **sweet spot** where it individual feels comfortable and where it also allows him to slim down that is found through trial and error
+* It is a lifelong journey. It is something that you need to do everyday of your life so setting a good pace is critical so that you do not burn out. Go as fast as you can tolerate. You do not have to go at the same pace always. When you are in the mood accelerate, if not take it slow but keep moving forward.
+* If trying to slim down, deficit should be small
+* The smaller the deficit, the longer it will take but a large deficit will make you weak, ravenous, will impair your workouts and may cause sleeping problems
+* Health is goal. Slimming down even a little will accrue health benefits
+
 
 
 

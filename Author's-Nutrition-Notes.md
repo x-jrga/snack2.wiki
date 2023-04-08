@@ -30,6 +30,11 @@
 * Check vital signs (body temperature, pulse rate. respiration rate, blood pressure)
 * Have blood lab work done every few months to track changes
 ***
+### Results
+
+[Lipid Panel and Glucose](https://xjrga.github.io/health/)
+
+***
 ### Hierarchical Cluster Graph - Edible Oils and Other
 
 ![Hierarchical Cluster Graph - Edible Oils and Other](https://pbs.twimg.com/media/FPq6tr0XIAIXben?format=png&name=large)

@@ -13,6 +13,6 @@ https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/#h8[https://ods.od
 
 ***
 ### Wikipedia
-Snack's author tried to create wikipedia page and wikipedia did not like it.
+Snack's author tried to create wikipedia article but wikipedia rejected it.
 
 https://en.wikipedia.org/wiki/Wikipedia:Articles_for_deletion/Snack:_Learning_Software_For_Nutrition[Wikipedia - Snack Learning Software For Nutrition]

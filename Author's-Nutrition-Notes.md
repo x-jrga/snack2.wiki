@@ -7,8 +7,8 @@
 ### The Calorie Budget (Energy Intake)
 * A good starting ball park figure for the energy intake is the number obtained from one of the basal metabolic rate equations. Individual can then increase or decrease the suggested calories according to how he/she feels and the results obtained over a few days or weeks.
 * There is a calorie intake sweet spot that allows individual to feel comfortable and slim down at the same time. It is found through trial and error.
-* It is a lifelong journey. It is something that you need to do everyday of your life so setting a good pace is critical so that you do not burn out. Go as fast as you can tolerate. You do not have to go at the same pace always. When you are in the mood accelerate, if not, take it slow but keep moving forward.
-* If trying to slim down, deficit should be small
+* It is a lifelong journey. It is something individual needs to do everyday of his/her life so setting a good pace is critical so that he/she does not burn out. Individual should go as fast as he/she can tolerate. Individual does not have to go at the same pace always. When he/she is in the mood, accelerate, if not, take it slow.
+* If trying to slim down, deficit should be small for highest probability of success
 * The smaller the deficit, the longer it will take but a large deficit will make you weak, ravenous, will impair your workouts and may cause sleeping problems
 * Health is goal. Slimming down even a little will accrue health benefits
 * There may be a point in time when a deficit is no longer needed
@@ -16,9 +16,9 @@
 ***
 ### Snack Solution Testing Process That Author Follows
 * Get a solution from Snack (food items and quantities)
-* Try it out for a day, week or month or longer. It is important to find out how your body reacts to the new food and that takes time.
-* If it works for you keep, if not, make adjustments, recalculate, get updated solution and try it again. Change food items, change quantities or both.
-* Author uses Snack to make sure he is within budget (calories) and to make sure he get the essential nutrients. Most of the time author eats the same things. 
+* Try it out for a day, week or month or longer. It is important to find out how individual's body reacts to the new food and that takes time.
+* If it works for individual, keep, if not, make adjustments, recalculate, get updated solution and try it again. Change food items, change quantities or both.
+* Author uses Snack to make sure he is within budget (calories) and to make sure he get the essential nutrients. Most of the time author eats from a limited menu.
 ***
 ### The Way Author Tracks Progress
 * Check body weight

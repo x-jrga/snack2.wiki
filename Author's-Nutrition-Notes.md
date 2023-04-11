@@ -6,7 +6,7 @@
 ## Personal Notes
 ### The Calorie Budget (Energy Intake)
 * A good starting ball park figure for the energy intake is the number obtained from one of the basal metabolic rate equations. Individual can then increase or decrease the suggested calories according to how he/she feels and the results obtained over a few days or weeks.
-* There is a calorie intake sweet spot where it allows individual to feel comfortable and where it also allows him/her to slim down. It is found through trial and error.
+* There is a calorie intake sweet spot that allows individual to feel comfortable and slim down at the same time. It is found through trial and error.
 * It is a lifelong journey. It is something that you need to do everyday of your life so setting a good pace is critical so that you do not burn out. Go as fast as you can tolerate. You do not have to go at the same pace always. When you are in the mood accelerate, if not, take it slow but keep moving forward.
 * If trying to slim down, deficit should be small
 * The smaller the deficit, the longer it will take but a large deficit will make you weak, ravenous, will impair your workouts and may cause sleeping problems

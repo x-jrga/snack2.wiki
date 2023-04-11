@@ -4,6 +4,7 @@
 * DASH and Mediterranean diet may help to lower blood pressure, prevent or reduce the risk of cardiovascular diseases, diabetes, kidney disease, gout, increase lifespan and promote healthy aging.
 ***
 ## Personal Notes
+* Author's original problem was overnutrition. An intake of calories that exceeded his expenditure so over time he became overweight which brought with it complications like high blood pressure, high cholesterol, high triglycerides, etc. To solve the problem he had to increase his expenditure to exceed his intake, follow suggestions from health organizations, get the necessary essential nutrients by eating healthy and wait for results which slowly appear. 
 ### The Calorie Budget (Energy Intake)
 * A good starting ball park figure for the energy intake is the number obtained from one of the basal metabolic rate equations. Individual can then increase or decrease the suggested calories according to how he/she feels and the results obtained over a few days or weeks.
 * There is a calorie intake sweet spot that allows individual to feel comfortable and slim down at the same time. It is found through trial and error.

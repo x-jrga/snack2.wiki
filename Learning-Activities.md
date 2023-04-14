@@ -14,8 +14,13 @@ Add one of your favorite foods to Snack's Food List.
 
 ### Activity #5
 Find out your:
+
 ✓ Calories
+
 ✓ Fiber
+
 ✓ Protein
+
 ✓ Sodium
+
 ✓ Saturated fat

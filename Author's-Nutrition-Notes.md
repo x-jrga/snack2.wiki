@@ -44,6 +44,8 @@
 ![Hierarchical Cluster Graph - Edible Oils and Other](https://pbs.twimg.com/media/FPq6tr0XIAIXben?format=png&name=large)
 
 ***
+### Nutrition Concept Map
+![Nutrition Concept Map](https://raw.githubusercontent.com/xjrga/xjrga.github.io/master/snack/images/nutrition.png)
 
 ### Important points on HGI vs LGI (from my nutrition books)
 
@@ -60,7 +62,6 @@ Glycemic index is important to take into account when designing diets to deliver
   * Frequency of ingestion
   * Type of carbohydrate (HGI vs LGI)
 * The amount of carbohydrate in meals has much greater influence on glycemia than source or type of carbohydrate
-When continued over several years, high rates of glucose absorption and the subsequent challenge to the pancreas to secrete insulin maybe the primary determinants of insulin resistance and eventual pancreatic failure that contribute strongly to etiology of diabetes and cardiovascular disease.
 * There is an active promotion of carbohydrate foods with a low glycemic index in the nutritional management of diabetes.
 * HGI carbohydrate meals shortens sleep onset.
 * Factors that Affect Glycemic Response to Foods
@@ -68,8 +69,6 @@ When continued over several years, high rates of glucose absorption and the subs
   * Composition of carbohydrate (content of sugars, resistant starch, etc)
   * Effects of cooking or processing
 ***
-### Nutrition Concept Map
-![Nutrition Concept Map](https://raw.githubusercontent.com/xjrga/xjrga.github.io/master/snack/images/nutrition.png)
 
 
 

@@ -5,7 +5,7 @@
 ***
 ## Personal Notes
 * Author's original problem was overnutrition, an intake of calories that exceeded his expenditure, so over time, he became overweight and that brought complications like high blood pressure, high cholesterol, high triglycerides and low energy that in the long term could have led to cardiovascular disease. To solve the problem before it got out of hand, he had to increase his expenditure to exceed his intake, follow suggestions from health organizations, get the necessary essential nutrients through healthy, nutrient-dense food and wait for slowly appearing results. It is a process that takes years in either direction it goes.
-### The Calorie Budget (Energy Intake)
+### Calorie Budget (Energy Intake)
 * A good starting ball park figure for the energy intake is the number obtained from one of the basal metabolic rate equations. Individual can then increase or decrease the suggested calories according to how he/she feels and the results obtained over a few days or weeks.
 * There is a calorie intake sweet spot that allows individual to feel comfortable and slim down at the same time. It is found through trial and error.
 * It is a lifelong journey. It is something individual needs to do everyday of his/her life so setting a good pace is critical so that he/she does not burn out. Individual should go as fast as he/she can tolerate. Individual does not have to go at the same pace always. When he/she is in the mood, accelerate, if not, take it slow.
@@ -14,6 +14,9 @@
 * Health is goal. Slimming down even a little will accrue health benefits
 * There may be a point in time when a deficit is no longer needed
 * Negative emotions and hypoglycemia will wreck individual's calorie budget plan
+### Exercise (Energy Expenditure)
+* Walking is easy (I walk everyday)
+* Strength training and cardio (walking, running) will get best results
 ***
 ### Snack Solution Testing Process That Author Follows
 * Get a solution from Snack (food items and quantities)

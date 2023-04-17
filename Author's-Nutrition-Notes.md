@@ -17,7 +17,6 @@
 ### Energy Expenditure - Exercise
 * Walking is easy (I walk everyday)
 * Strength training and cardio (walking, running) will get best results
-***
 ### Other
 * Drinking a glass of water before every meal will keep you hydrated
 * Keep an eye on the salt

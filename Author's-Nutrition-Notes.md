@@ -18,6 +18,10 @@
 * Walking is easy (I walk everyday)
 * Strength training and cardio (walking, running) will get best results
 ***
+### Other
+* Drinking a glass of water before every meal will keep you hydrated
+* Keep an eye on the salt
+***
 ### Snack Solution Testing Process That Author Follows
 * Get a solution from Snack (food items and quantities)
 * Try it out for a day, week or month or longer. It is important to find out how individual's body reacts to the new food and that takes time.

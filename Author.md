@@ -1,5 +1,5 @@
 ## Biography
-Jorge Rolando Garcia de Alba "JR" created, designed and maintains this project. He was born in USA.
+Jorge Rolando Garcia de Alba "JR" created, designed and maintains this project. He was born in USA. You can email him at jorge.r.garciadealba@gmail.com.
 
 He graduated from:
 * ITESM with a B.S in Food Industry Engineering

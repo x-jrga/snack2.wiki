@@ -1,5 +1,5 @@
-## Author
-Jorge Rolando Garcia de Alba "JR" created, designed and maintains this project.
+## Biography
+Jorge Rolando Garcia de Alba "JR" created, designed and maintains this project. He was born in USA.
 
 He graduated from:
 * ITESM with a B.S in Food Industry Engineering

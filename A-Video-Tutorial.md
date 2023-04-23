@@ -6,7 +6,7 @@ User creates a simple diet mix using nutrient constraints.
 ![create_mix_01](https://user-images.githubusercontent.com/34943260/230655708-73af3d66-b213-4947-9df0-9b352c796000.gif)
 When mix is pinned, all constraints are converted to food nutrient constraints.
 ***
-### Create 10% Low-Fat Diet Mix Using Nutrient and Nutrient Ratio Constraints
+### Create Low-Fat Diet Mix Using Nutrient and Nutrient Ratio Constraints
 ![create_mix_02](https://user-images.githubusercontent.com/34943260/230656997-73720353-b160-4fca-b16f-43747c10d289.gif)
 User creates a simple diet mix using nutrient and nutrient ratio constraints.
 ***

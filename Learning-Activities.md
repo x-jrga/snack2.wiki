@@ -10,7 +10,7 @@ Create one mix that provides 2000 Kcals.
 Create one mix that provides 40 grams of dietary fiber and 50 grams of protein.
 
 ### Activity #4
-Add one of your favorite foods to Snack's Food List.
+Add your favorite food to Snack's Food List.
 
 ### Activity #5
 Find out your:

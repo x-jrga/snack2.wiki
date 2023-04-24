@@ -15,7 +15,7 @@
 * There may be a point in time when a deficit is no longer needed
 * Negative emotions and hypoglycemia will wreck individual's calorie budget plan
 ### Energy Expenditure - Exercise
-* Walking is easy (I walk everyday)
+* Walking is easy
 * Strength training and cardio (walking, running) will get best results
 ### Other
 * Drinking a glass of water before every meal will keep you hydrated

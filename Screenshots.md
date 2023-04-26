@@ -1,5 +1,5 @@
-### Snack energy
-![image-2023-01-13-19-20-09](https://user-images.githubusercontent.com/34943260/212443971-bd6142e5-b066-406a-903c-1ecf5725e7fa.png)
+### Snack energy (Release 1250)
+![screenshot_1250](https://user-images.githubusercontent.com/34943260/234666324-c4104093-ee11-4b14-8d97-7eee40851210.png)
 * **Control-h** maximizes upper panel. 
 * **Control-l** maximizes bottom panel. 
 * **Control-m** sets upper and bottom panel in normal position.

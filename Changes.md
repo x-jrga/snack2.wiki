@@ -3,6 +3,7 @@ Build History
 
 | Build | Date | Description
 | --- | ------------ | --- |
+| [Build 1250](#a1250) | Apr 26, 2023 | |
 | [Build 1240](#a1240) | Mar 29, 2023 | |
 | [Build 1230](#a1230) | Feb 26, 2023 | |
 | [Build 1220](#a1220) | Jan 14, 2023 | |
@@ -28,6 +29,12 @@ Build History
 | [Build 860](#a860) | July 29, 2022 | |
 | [Build 850](#a850) | June 08, 2022 | |
 | [Build 840](#a840) | ? | |
+***
+<a id="a1250">Build 1250</a> - Apr 26, 2023
+*  Add xml import and export of individual food items
+*  Moved mix combo box to top
+*  Add key delete erases log
+*  Add food item xml schema
 ***
 <a id="a1240">Build 1240</a> - Mar 29, 2023
 * Fix meal portion reload on solve

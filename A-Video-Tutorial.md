@@ -1,8 +1,8 @@
-### Import a food item (Release 1250)
+### Import Food Item (Release 1250)
 ![import_food_item](https://user-images.githubusercontent.com/34943260/234665275-ea7d9b61-1397-43b6-9c25-6e56668666db.gif)
 User imports a food item
 ***
-### Import a mix
+### Import Mix
 ![import_food_mix](https://user-images.githubusercontent.com/34943260/234665324-a27af3ed-f95d-4189-8334-8a927db80c68.gif)
 User imports a mix
 ***

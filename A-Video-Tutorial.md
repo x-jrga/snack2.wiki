@@ -1,10 +1,10 @@
 ### Import Food Item
 ![import_food_item](https://user-images.githubusercontent.com/34943260/234665275-ea7d9b61-1397-43b6-9c25-6e56668666db.gif)
-User imports food item shared by another user. 
+User imports food item shared by another user. We would like encourage food item sharing amongst nutrition students so they can find the best food items and data.
 ***
 ### Import Mix
 ![import_food_mix](https://user-images.githubusercontent.com/34943260/234665324-a27af3ed-f95d-4189-8334-8a927db80c68.gif)
-User imports mix shared by another user.
+User imports mix shared by another user. We would like encourage mix sharing amongst nutrition students so they can work as a team and find the best solution.
 ***
 ### Create Diet Mix Using Nutrient Constraints
 ![create_mix_00](https://user-images.githubusercontent.com/34943260/230655209-d6590a50-571b-43f4-8e89-7c1ac2fc9ecb.gif)

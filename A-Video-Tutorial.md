@@ -1,4 +1,4 @@
-### Importing a food item (New release 1250)
+### Importing a food item (Release 1250)
 ![import_food_item](https://user-images.githubusercontent.com/34943260/234665275-ea7d9b61-1397-43b6-9c25-6e56668666db.gif)
 User imports a food item
 ***

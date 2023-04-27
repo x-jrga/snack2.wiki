@@ -1,3 +1,7 @@
+### Export Food Item
+![export_food_item](https://user-images.githubusercontent.com/34943260/234953681-efac2806-d737-4a5d-a46b-21e1dba4c308.gif)
+User exports food item.
+***
 ### Import Food Item
 ![import_food_item](https://user-images.githubusercontent.com/34943260/234665275-ea7d9b61-1397-43b6-9c25-6e56668666db.gif)
 User imports food item shared by another user. We would like encourage food item sharing amongst nutrition students so they can find the best food items and data.

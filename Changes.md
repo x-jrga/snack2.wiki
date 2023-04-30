@@ -3,6 +3,7 @@ Build History
 
 | Build | Date | Description
 | --- | ------------ | --- |
+| [Build 1260](#a1260) | Apr 30, 2023 | |
 | [Build 1250](#a1250) | Apr 26, 2023 | |
 | [Build 1240](#a1240) | Mar 29, 2023 | |
 | [Build 1230](#a1230) | Feb 26, 2023 | |
@@ -29,6 +30,11 @@ Build History
 | [Build 860](#a860) | July 29, 2022 | |
 | [Build 850](#a850) | June 08, 2022 | |
 | [Build 840](#a840) | ? | |
+***
+<a id="a1260">Build 1260</a> - Apr 30, 2023
+*  Fix glycemic value on food import
+*  Fix selected food list for mix on food list delete event
+*  Fix import and export ampersand (&) bug
 ***
 <a id="a1250">Build 1250</a> - Apr 26, 2023
 *  Add xml import and export of individual food items

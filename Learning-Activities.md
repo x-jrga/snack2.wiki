@@ -24,3 +24,7 @@ Find out your daily:
 ✓ Sodium
 
 ✓ Saturated fat
+
+### Activity #6
+Find out how much food you would have to eat to get 50g of protein.
+

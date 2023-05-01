@@ -26,5 +26,5 @@ Find out your daily:
 ✓ Saturated fat
 
 ### Activity #6
-Compare different food items to see how much food 50g of protein is.
+Compare different food items to see how much food (as in grams) 50g of protein is.
 

@@ -1,0 +1,3 @@
+Snack Nutrition Software was created because the author, Jorge Rolando Garcia de Alba knew that by changing his diet he could improve his health and it did. He needed a tool that would allow him to manipulate his diet at the nutrient level with the objective of finding the set of the most nourishing food combinations that would improve his health and support his active lifestyle.
+
+[Why Was Snack Nutrition Software Created?](https://www.youtube.com/watch?v=TEbrMJpJoiY)

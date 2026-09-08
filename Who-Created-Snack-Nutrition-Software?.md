@@ -1,0 +1,3 @@
+The author is Jorge Rolando Garcia de Alba. He is a graduate from [Monterrey Tech](https://tec.mx/), [Texas A&M University in College Station](https://www.tamu.edu/) and [The University of Arizona in Tucson](https://www.arizona.edu/). He also took French 101 at [Laval University in Quebec](https://www.ulaval.ca/en). He was born in Texas, is single and has no kids. He does not take drugs, does not drink alcohol and does not eat junk food.
+
+[Who Created Snack Nutrition Software?](https://www.youtube.com/watch?v=mi7j93ZKf0U)

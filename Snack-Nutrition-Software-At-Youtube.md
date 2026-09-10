@@ -1,3 +1,1 @@
-This is Snack Nutrition Software's youtube channel.
-
-[See more](https://www.youtube.com/@SnackSoftware)
+[See more](https://www.youtube.com/playlist?list=PLlSrS-1-sjhIflkaPEKqhcF5VbGxJue0B)

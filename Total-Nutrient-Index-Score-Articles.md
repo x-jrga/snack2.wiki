@@ -17,7 +17,7 @@ Articles
 Underconsumed Nutrients From Dietary Guidelines For Americans 2015-2020
 </p>
 <p align="center">
-<img width="931" height="704" alt="underconsumed_nutrients" src="https://github.com/user-attachments/assets/78b012b5-2a63-4df5-8ec4-ec406fe64a96" />
+<img width="95%" height="95%" alt="underconsumed_nutrients" src="https://github.com/user-attachments/assets/78b012b5-2a63-4df5-8ec4-ec406fe64a96" />
 </p>
 
 
@@ -26,7 +26,7 @@ Underconsumed Nutrients From Dietary Guidelines For Americans 2015-2020
 The Total Nutrient Index Score 
 </p>
 <p align="center">
-<img width="1037" height="695" alt="total_nutrient_index_us" src="https://github.com/user-attachments/assets/9eeb463d-833c-41e5-9b68-833d671c3165" />
+<img width="95%" height="95%" alt="total_nutrient_index_us" src="https://github.com/user-attachments/assets/9eeb463d-833c-41e5-9b68-833d671c3165" />
 </p>
 
 

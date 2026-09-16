@@ -5,11 +5,11 @@
 Articles
 </p>
 
-* [The Total Nutrient Index is a Useful Measure for Assessing Total Micronutrient Exposures Among US Adults](https://jn.nutrition.org/article/S0022-3166(22)00564-8/fulltext)
+* [A Narrative Review Of Nutrient Based Indexes To Assess Diet Quality And The Proposed Total Nutrient Index That Reflects Total Dietary Exposures](https://www.tandfonline.com/doi/full/10.1080/10408398.2021.1967872)
 
-* [A narrative review of nutrient based indexes to assess diet quality and the proposed total nutrient index that reflects total dietary exposures](https://www.tandfonline.com/doi/full/10.1080/10408398.2021.1967872)
+* [The Total Nutrient Index Is A Useful Measure for Assessing Total Micronutrient Exposures Among US Adults](https://jn.nutrition.org/article/S0022-3166(22)00564-8/fulltext)
 
-* [Application of the Total Nutrient Index as a Precision Nutrition Tool to Address Dietary Recommendations Across the Life Course](https://www.sciencedirect.com/science/article/pii/S2212267226000833)
+* [Application Of The Total Nutrient Index As A Precision Nutrition Tool To Address Dietary Recommendations Across the Life Course](https://www.sciencedirect.com/science/article/pii/S2212267226000833)
 
 
 

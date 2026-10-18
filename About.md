@@ -1,1 +1,0 @@
-Snack Nutrition Software is a software application that calculates and maximizes the nutritional value of food combinations. It minimizes both deficiency and excess of nutrients in your food selection to try to give you the best possible nourishment.

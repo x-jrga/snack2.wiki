@@ -8,5 +8,6 @@ The National Academies of Sciences, Engineering, and Medicine
 * [Dietary Reference Intakes Summary Tables](https://www.ncbi.nlm.nih.gov/books/NBK545442/)
 * [Dietary Reference Intakes Summary Tables](https://www.nationalacademies.org/read/25353/chapter/28)
 * [Dietary Reference Intakes: The Essential Guide to Nutrient Requirements](https://www.nationalacademies.org/projects/HMD-FNB-18-P-120/publication/11537)
+* [Dietary Reference Intakes Nutrient Recommendations Report](https://ods.od.nih.gov/HealthInformation/nutrientrecommendations.aspx)
 
 
